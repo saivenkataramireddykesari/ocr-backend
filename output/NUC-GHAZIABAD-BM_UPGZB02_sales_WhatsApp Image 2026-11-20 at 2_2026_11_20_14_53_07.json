@@ -1,0 +1,102 @@
+{
+  "file_name": "NUC-GHAZIABAD-BM_UPGZB02_sales_WhatsApp Image 2026-11-20 at 2_2026_11_20_14_53_07.jpeg",
+  "document_type": "STOCK & SALES ANALYSIS",
+  "company_name": "TAYAL PHARMACEUTICALS",
+  "date": "01-10-2026 - 04-11-2026",
+  "tables": [
+    {
+      "table_name": "STOCK & SALES ANALYSIS",
+      "columns": [
+        "ITEM DESCRIPTION",
+        "OPENING",
+        "RECEIPT",
+        "ISSUE",
+        "CLOSING"
+      ],
+      "rows": [
+        [
+          "PULSE PHARMACEUTICAL (NUCLEUS DIV)",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "DEKSAL SPRAY 1000IU 1 PC",
+          "11",
+          "19",
+          "13",
+          "17"
+        ],
+        [
+          "DEKSAL DROP 15 ML",
+          "208",
+          "480",
+          "347",
+          "341"
+        ],
+        [
+          "DEKSEL NEO 5 ML",
+          "16",
+          "1200",
+          "320",
+          "896"
+        ],
+        [
+          "KINDERMOL SYP",
+          "0",
+          "320",
+          "152",
+          "168"
+        ],
+        [
+          "XTRACAL HD 1*10",
+          "22",
+          "50",
+          "64",
+          "8"
+        ],
+        [
+          "XTRACAL MD 1*15",
+          "0",
+          "150",
+          "86",
+          "64"
+        ],
+        [
+          "XTRACAL PM 1*10",
+          "10",
+          "0",
+          "0",
+          "10"
+        ],
+        [
+          "XTRACAL-P SYP 200 ML",
+          "200 ML",
+          "55",
+          "90",
+          "96"
+        ],
+        [
+          "TOTAL",
+          "58581",
+          "237044",
+          "115967",
+          "169472"
+        ]
+      ],
+      "row_count": 10,
+      "col_count": 5,
+      "has_merged_cells": false
+    }
+  ],
+  "plain_text": "TAYAL PHARMACEUTICALS\n67/3, NAI BASTI GHAZIABAD.\nPhone : 0120-2747818,9810510494\nGSTIN : 09AAOPT5873A1Z9\nSTOCK & SALES ANALYSIS (PULSE PHARMACEUTICAL (NUCLEUS DIV)) 01-10-2026 - 04-11-2026\nITEM DESCRIPTION OPENING RECEIPT ISSUE CLOSING\nPULSE PHARMACEUTICAL (NUCLEUS DIV)\nDEKSAL SPRAY 1000IU 1 PC 11 19 13 17\nDEKSAL DROP 15 ML 208 480 347 341\nDEKSEL NEO 5 ML 16 1200 320 896\nKINDERMOL SYP 0 320 152 168\nXTRACAL HD 1*10 22 50 64 8\nXTRACAL MD 1*15 0 150 86 64\nXTRACAL PM 1*10 10 0 0 10\nXTRACAL-P SYP 200 ML 200 ML 55 90 96\nTOTAL 58581 237044 115967 169472",
+  "metadata": {
+    "file_name": "NUC-GHAZIABAD-BM_UPGZB02_sales_WhatsApp Image 2026-11-20 at 2_2026_11_20_14_53_07.jpeg",
+    "file_path": "D:\\TEST\\backend\\input\\NUC-GHAZIABAD-BM_UPGZB02_sales_WhatsApp Image 2026-11-20 at 2_2026_11_20_14_53_07.jpeg",
+    "file_size": 75486,
+    "file_extension": ".jpeg",
+    "processed_at": "2026-12-08 10:59:11.633814",
+    "extraction_time_ms": 19911
+  }
+}

@@ -1,0 +1,145 @@
+{
+  "file_name": "MAX-AURANGABAD-BM_MHBLD02_sales_rajat may 26_2026_05_31_23_27_16.PDF",
+  "document_type": "Stock & Sales Report",
+  "company_name": "RAJAT MEDICAL AGENCIES",
+  "date": "MAY-2026",
+  "tables": [
+    {
+      "table_name": "Stock & Sales Data",
+      "columns": [
+        "Product Name",
+        "Pack",
+        "LstSL",
+        "Open",
+        "Recd.",
+        "Sales",
+        "Close",
+        "Order",
+        "Pend",
+        "LstMove"
+      ],
+      "rows": [
+        [
+          "ARTHOCERIN- G TAB",
+          "10'S",
+          "",
+          "41",
+          "",
+          "",
+          "41",
+          "-41",
+          "13",
+          "04/03/26"
+        ],
+        [
+          "BAKBONE TAB",
+          "15'S",
+          "12",
+          "27",
+          "",
+          "13",
+          "14",
+          "-14",
+          "",
+          "23/05/26"
+        ],
+        [
+          "BAKWEL AP",
+          "10'S",
+          "",
+          "10",
+          "",
+          "",
+          "10",
+          "-10",
+          "",
+          "24/03/26"
+        ],
+        [
+          "DEKSEL NANO (60000)",
+          "5ML",
+          "420",
+          "822",
+          "",
+          "350",
+          "472",
+          "-472",
+          "300",
+          "30/05/26"
+        ],
+        [
+          "DEKSEL SPRAY",
+          "15ML",
+          "",
+          "10",
+          "",
+          "",
+          "10",
+          "-10",
+          "10",
+          "01/09/25 *"
+        ],
+        [
+          "ENZOY-LIQUID",
+          "200ML",
+          "",
+          "30",
+          "",
+          "",
+          "30",
+          "-30",
+          "",
+          "/"
+        ],
+        [
+          "NEXPAR LA TAB",
+          "15'S",
+          "",
+          "1",
+          "",
+          "",
+          "1",
+          "-1",
+          "120",
+          "07/11/25"
+        ],
+        [
+          "XGESIC-LA",
+          "15'S",
+          "12",
+          "",
+          "",
+          "",
+          "0",
+          "0",
+          "30",
+          "03/04/26"
+        ],
+        [
+          "XTRACAL CT",
+          "15'S",
+          "30",
+          "65",
+          "",
+          "24",
+          "41",
+          "-41",
+          "615",
+          "26/05/26"
+        ]
+      ],
+      "row_count": 9,
+      "col_count": 10,
+      "has_merged_cells": false
+    }
+  ],
+  "plain_text": "RAJAT MEDICAL AGENCIES\nStock & Sales Report for the month MAY-2026 for : PULSE PHARMACEUTICALS (DIV.: PULSE HD) Page : 1\nLast Month Sales 33,825.96 Open. Value 93,525.62\nReceipt Value 0.00 Sales Value 28,147.92\nClosing Value 60,516.02 [Order Value +0.00 -60516.02 ] [Pend.Value 153835.52]\n* - Near Expiry Product, # - Scheme On Product",
+  "metadata": {
+    "file_name": "MAX-AURANGABAD-BM_MHBLD02_sales_rajat may 26_2026_05_31_23_27_16.PDF",
+    "file_path": "D:\\TEST\\backend\\input\\MAX-AURANGABAD-BM_MHBLD02_sales_rajat may 26_2026_05_31_23_27_16.PDF",
+    "file_size": 2862,
+    "file_extension": ".pdf",
+    "processed_at": "2026-09-04 11:52:42.987896",
+    "extraction_time_ms": 24468
+  }
+}

@@ -1,0 +1,192 @@
+{
+  "file_name": "MAX-CHENNAI-BL_TNTNV04_sales_SREE NATARAJA AGENCIES_AUG_26 STATEMENT_2026_09_06_22_19_20.pdf",
+  "document_type": "Stock And Sales Statement",
+  "company_name": "SRI NATARAJA MEDICAL AGENCIES",
+  "date": "01/08/2026 To 31/08/2026",
+  "tables": [
+    {
+      "table_name": "Stock And Sales Statement",
+      "columns": [
+        "SlNo",
+        "Product Name",
+        "Pack",
+        "Op. Stock",
+        "Pur. Qty",
+        "Pur. Free",
+        "Sales Qty",
+        "Sales Free",
+        "Sal. Amt",
+        "Cl.Stock",
+        "Stock Value"
+      ],
+      "rows": [
+        [
+          "1",
+          "ARTHOCERIN-G",
+          "10S",
+          "3",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "2",
+          "BAKBONE",
+          "15S",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "3",
+          "DEKSEL 60000",
+          "5ML",
+          "453",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "4",
+          "KNEE FLEX",
+          "10S",
+          "22",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "5",
+          "NEXPAR LA",
+          "15S",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "6",
+          "VOLTANEURO N DN",
+          "10S",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "7",
+          "XTRACAL CT",
+          "15S",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      ],
+      "row_count": 7,
+      "col_count": 11,
+      "has_merged_cells": false
+    },
+    {
+      "table_name": "Summary",
+      "columns": [
+        "Summary",
+        "OpStockValue",
+        "Purchase",
+        "PR",
+        "LM SalValue"
+      ],
+      "rows": [
+        [
+          "Goods Value",
+          "50828.73",
+          "-46713.61",
+          "46713.61",
+          "473.58"
+        ],
+        [
+          "Amount",
+          "53370.17",
+          "-49049.31",
+          "49049.31",
+          "472.40"
+        ]
+      ],
+      "row_count": 2,
+      "col_count": 5,
+      "has_merged_cells": false
+    },
+    {
+      "table_name": "Non Moving Product",
+      "columns": [
+        "Product Name",
+        "Pack",
+        "Current Stock",
+        "Stock Value",
+        "Last(90)Days Sales",
+        "Excess Stock %",
+        "Last Purchase Date",
+        "Last Sales Date"
+      ],
+      "rows": [],
+      "row_count": 0,
+      "col_count": 8,
+      "has_merged_cells": false
+    },
+    {
+      "table_name": "Short Expiry List",
+      "columns": [
+        "Product Name",
+        "Pack",
+        "Batch",
+        "Expiry",
+        "Current Stock",
+        "Stock Value",
+        "Supplier Name",
+        "Age"
+      ],
+      "rows": [],
+      "row_count": 0,
+      "col_count": 8,
+      "has_merged_cells": false
+    }
+  ],
+  "plain_text": "PULSE MAXIMUS\nPage No :1\nUser Name: UMA\nPrint Datetime: 31/Aug/2026 22:04:37",
+  "metadata": {
+    "file_name": "MAX-CHENNAI-BL_TNTNV04_sales_SREE NATARAJA AGENCIES_AUG_26 STATEMENT_2026_09_06_22_19_20.pdf",
+    "file_path": "D:\\TEST\\backend\\input\\MAX-CHENNAI-BL_TNTNV04_sales_SREE NATARAJA AGENCIES_AUG_26 STATEMENT_2026_09_06_22_19_20.pdf",
+    "file_size": 15437,
+    "file_extension": ".pdf",
+    "processed_at": "2026-09-30 15:37:13.422240",
+    "extraction_time_ms": 13660
+  }
+}

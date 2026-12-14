@@ -1,0 +1,189 @@
+{
+  "file_name": "STI-VIJAYAWADA-BM_APGNT04_sales_VLMC August Guntur_2026_09_16_11_03_39.pdf",
+  "document_type": "Stock and Sales",
+  "company_name": "VIJAYA LAKSHMI MEDICAL CORPORATION",
+  "date": "01/Aug/2026 To 31/Aug/2026",
+  "tables": [
+    {
+      "table_name": "Stock Value Summary",
+      "columns": [
+        "Description",
+        "Value"
+      ],
+      "rows": [
+        [
+          "Opening Stock Value",
+          "1,50,003.63"
+        ],
+        [
+          "Purchase Value",
+          "71,998.92"
+        ],
+        [
+          "Pur.Returns Value",
+          "0.00"
+        ],
+        [
+          "Sales Value",
+          "42,833.28"
+        ],
+        [
+          "Sales.Returns Value",
+          "0.00"
+        ],
+        [
+          "Closing Stock Value",
+          "1,74,415.93"
+        ]
+      ],
+      "row_count": 6,
+      "col_count": 2,
+      "has_merged_cells": false
+    },
+    {
+      "table_name": "Item-wise Stock Details",
+      "columns": [
+        "Group/Item Name",
+        "Pack",
+        "Opening Qty",
+        "Recd.Qty",
+        "Issued Qty",
+        "ClsQty"
+      ],
+      "rows": [
+        [
+          "PULSE PHARMA - (STIMULUS )",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "ACTIVMOD 100 TAB",
+          "1X10",
+          "410.00",
+          "",
+          "",
+          "410.00"
+        ],
+        [
+          "ACTIVMOD 200 TAB",
+          "1X10",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "DEKSEL ND",
+          "1X5ML",
+          "529.00",
+          "",
+          "80.00",
+          "449.00"
+        ],
+        [
+          "HISTAVERT -24 MG TAB",
+          "1X15",
+          "50.00",
+          "150.00",
+          "41.00",
+          "159.00"
+        ],
+        [
+          "HISTAVERT-16MG TAB",
+          "1X15",
+          "114.00",
+          "264.00",
+          "138.00",
+          "240.00"
+        ],
+        [
+          "HISTAVERT-8MG TAB",
+          "1X15",
+          "",
+          "180.00",
+          "96.00",
+          "84.00"
+        ],
+        [
+          "LEXADEP 10MG",
+          "1X10",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "MELSOMA 12ML",
+          "1X12ML",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "MELSOMA 12ML SPRAY",
+          "1X12ML",
+          "6.00",
+          "",
+          "",
+          "6.00"
+        ],
+        [
+          "MELSOMA HD 100ML",
+          "1X100ML",
+          "11.00",
+          "",
+          "",
+          "11.00"
+        ],
+        [
+          "PRENURA PLUS TAB",
+          "1X10",
+          "105.00",
+          "102.00",
+          "83.00",
+          "124.00"
+        ],
+        [
+          "SOLUFY 150ML",
+          "1X150ML",
+          "58.00",
+          "",
+          "10.00",
+          "48.00"
+        ],
+        [
+          "PULSE PHARMA - (STIMULUS ) Total",
+          "",
+          "1,283.00",
+          "696.00",
+          "448.00",
+          "1,531.00"
+        ],
+        [
+          "Grand Total",
+          "",
+          "1,283.00",
+          "696.00",
+          "448.00",
+          "1,531.00"
+        ]
+      ],
+      "row_count": 15,
+      "col_count": 6,
+      "has_merged_cells": false
+    }
+  ],
+  "plain_text": "FIRST FLOOR,CHAPARAI BAZAR,KUGLAR HOSPITAL ROAD KOTHAPETA,GUNTUR,SHOP NO:0863-2214486\nPage 1 of 1",
+  "metadata": {
+    "file_name": "STI-VIJAYAWADA-BM_APGNT04_sales_VLMC August Guntur_2026_09_16_11_03_39.pdf",
+    "file_path": "D:\\TEST\\backend\\input\\STI-VIJAYAWADA-BM_APGNT04_sales_VLMC August Guntur_2026_09_16_11_03_39.pdf",
+    "file_size": 60065,
+    "file_extension": ".pdf",
+    "processed_at": "2026-09-18 10:00:15.741776",
+    "extraction_time_ms": 130617
+  }
+}

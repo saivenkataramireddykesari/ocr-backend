@@ -1,0 +1,97 @@
+{
+  "file_name": "MAX-SILIGURI-BM_WBSLG02_sales_IMG-20260901-WA0010_2026_09_02_10_13_43.jpg",
+  "document_type": "Sales & Stock Statement",
+  "company_name": "PULSE PHARMACEUTICAL PVT.LTD., M/S RUCHI MEDICO",
+  "date": "01/08/2026 Upto 31/08/2026, Sep 1,2026",
+  "tables": [
+    {
+      "table_name": "Sales & Stock Statement",
+      "columns": [
+        "PRODUCT NAME",
+        "PACKING",
+        "Op.Bal. Qty.",
+        "Receipt Qty.",
+        "Total Qty.",
+        "Issue Qty.",
+        "Closing Balance"
+      ],
+      "rows": [
+        [
+          "ARTHOCERIN A TAB",
+          "10'S",
+          "30",
+          "0",
+          "30",
+          "10",
+          "20"
+        ],
+        [
+          "ARTHOCERING TAB",
+          "10'S",
+          "100",
+          "0",
+          "100",
+          "0",
+          "100"
+        ],
+        [
+          "BAKBONE TAB",
+          "15'S",
+          "8",
+          "0",
+          "8",
+          "2",
+          "6"
+        ],
+        [
+          "DEKSEL 60000 SYP",
+          "5 x 5ML",
+          "338",
+          "300",
+          "638",
+          "290",
+          "348"
+        ],
+        [
+          "NEXPAR LA",
+          "15'S",
+          "16",
+          "3",
+          "19",
+          "15",
+          "4"
+        ],
+        [
+          "SAFEGUARD SR TAB(NEW 15S",
+          "15'S",
+          "6",
+          "0",
+          "6",
+          "0",
+          "6"
+        ],
+        [
+          "TOTAL",
+          "",
+          "149413",
+          "107343",
+          "256755",
+          "102146",
+          "150706"
+        ]
+      ],
+      "row_count": 7,
+      "col_count": 7,
+      "has_merged_cells": false
+    }
+  ],
+  "plain_text": "Page No.1\nM/S RUCHI MEDICO\n30/26,SISIR BHADURI SARANI,KHUDIRAMPALLY\nPULSE PHARMACEUTICAL PVT.LTD.\nSales & Stock Statement(From 01/08/2026 Upto 31/08/2026)\nSep 1,2026\n*****",
+  "metadata": {
+    "file_name": "MAX-SILIGURI-BM_WBSLG02_sales_IMG-20260901-WA0010_2026_09_02_10_13_43.jpg",
+    "file_path": "D:\\TEST\\backend\\input\\MAX-SILIGURI-BM_WBSLG02_sales_IMG-20260901-WA0010_2026_09_02_10_13_43.jpg",
+    "file_size": 155382,
+    "file_extension": ".jpg",
+    "processed_at": "2026-09-30 15:24:02.202933",
+    "extraction_time_ms": 20373
+  }
+}

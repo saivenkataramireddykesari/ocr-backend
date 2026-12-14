@@ -1,0 +1,88 @@
+{
+  "file_name": "NUC-SILIGURI-BM_WBSLG02_sales_RUCHI_2026_07_02_23_42_35.jpeg",
+  "document_type": "Sales & Stock Statement",
+  "company_name": "M/S RUCHI MEDICO",
+  "date": "Jun 25,2026",
+  "tables": [
+    {
+      "table_name": "Sales & Stock Details",
+      "columns": [
+        "PRODUCT NAME",
+        "PACKING",
+        "Op.Bal. Qty.",
+        "Receipt Qty.",
+        "Total Qty.",
+        "Issue Qty.",
+        "Closing Balance"
+      ],
+      "rows": [
+        [
+          "DEKSEL NANO DROPS",
+          "15ML",
+          "3",
+          "0",
+          "3",
+          "3",
+          "0"
+        ],
+        [
+          "DEKSEL NEO SYP",
+          "5 x5ml",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "NEXPAR SYP 100ML",
+          "100 ML",
+          "6",
+          "0",
+          "6",
+          "0",
+          "6"
+        ],
+        [
+          "XTRACAL HD 15'S",
+          "15'S",
+          "4",
+          "0",
+          "4",
+          "0",
+          "4"
+        ],
+        [
+          "XTRACAL PM",
+          "10'S",
+          "106",
+          "1",
+          "107",
+          "1",
+          "106"
+        ],
+        [
+          "TOTAL",
+          "",
+          "15799",
+          "139",
+          "15938",
+          "581",
+          "15374"
+        ]
+      ],
+      "row_count": 6,
+      "col_count": 7,
+      "has_merged_cells": false
+    }
+  ],
+  "plain_text": "Page No.1\nM/S RUCHI MEDICO\n30/26,SISIR BHADURI SARANI,KHUDIRAMPALLY\nSales & Stock Statement(From 26/05/2026 Upto 25/06/2026)\nJun 25,2026\nPULSE PHARMACEUTICAL PVT.LTD.\n*****",
+  "metadata": {
+    "file_name": "NUC-SILIGURI-BM_WBSLG02_sales_RUCHI_2026_07_02_23_42_35.jpeg",
+    "file_path": "D:\\TEST\\backend\\input\\NUC-SILIGURI-BM_WBSLG02_sales_RUCHI_2026_07_02_23_42_35.jpeg",
+    "file_size": 144832,
+    "file_extension": ".jpeg",
+    "processed_at": "2026-10-08 16:18:18.343627",
+    "extraction_time_ms": 22291
+  }
+}

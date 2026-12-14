@@ -1,0 +1,168 @@
+{
+  "file_name": "NUC-VARANASI-BM_UPVNS07_sales_WhatsApp Image 2026-09-04 at 08_2026_09_04_08_30_47.jpeg",
+  "document_type": "Stock & Sales Analysis and Purchase Detail",
+  "company_name": "MILTON LIFECARE PVT. LTD",
+  "date": "01-08-2026 - 31-08-2026",
+  "tables": [
+    {
+      "table_name": "STOCK & SALES ANALYSIS (PULSE PHRAMACEUTICAL S(NUCLEUS))",
+      "columns": [
+        "ITEM DESCRIPTION",
+        "UNIT",
+        "OPENING QTY.",
+        "OPENING VALUE",
+        "RECEIPT QTY.",
+        "RECEIPT VALUE",
+        "ISSUE QTY.",
+        "ISSUE VALUE",
+        "CLOSING QTY.",
+        "CLOSING VALUE",
+        "DUMP QTY."
+      ],
+      "rows": [
+        [
+          "PULSE PHRAMACEUTICALS(NUCLEUS)",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "DEKSEL KIDS NANO DROPS",
+          "BOTTLE",
+          "480",
+          "71270.40",
+          "240",
+          "35635.20",
+          "240",
+          "22399.20",
+          "480",
+          "71270.40",
+          "240"
+        ],
+        [
+          "DEKSEL NEO 5S",
+          "BOTTLE",
+          "900",
+          "64269.00",
+          "-",
+          "0.00",
+          "-",
+          "0.00",
+          "900",
+          "64269.00",
+          "300"
+        ],
+        [
+          "DEKSEL SPRAY 1000IU",
+          "15ML SPRAY",
+          "-",
+          "0.00",
+          "-",
+          "0.00",
+          "-",
+          "0.00",
+          "-",
+          "0.00",
+          "-"
+        ],
+        [
+          "XTRACAL P SYRUP",
+          "BOTTLE",
+          "114",
+          "15395.70",
+          "110",
+          "14855.50",
+          "96",
+          "9002.88",
+          "128",
+          "17286.40",
+          "2"
+        ],
+        [
+          "TOTAL",
+          "",
+          "1494",
+          "150935.10",
+          "350",
+          "50490.70",
+          "336",
+          "31402.08",
+          "1508",
+          "152825.80",
+          "0"
+        ]
+      ],
+      "row_count": 6,
+      "col_count": 11,
+      "has_merged_cells": false
+    },
+    {
+      "table_name": "PURCHASE DETAIL",
+      "columns": [
+        "SUPPLIER NAME",
+        "INVOICE NO.",
+        "DATE",
+        "RECEIVE DATE",
+        "AMOUNT",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "rows": [
+        [
+          "PULSE PHARMACEUTICALS PVT LTD",
+          "UP/MX/26/109",
+          "25-08-2026",
+          "25-08-2026",
+          "337002.00",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "PULSE PHARMACEUTICALS PVT LTD",
+          "UP/NU/26/230",
+          "25-08-2026",
+          "25-08-2026",
+          "51597.00",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "TOTAL :",
+          "",
+          "",
+          "",
+          "388599.00",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "row_count": 3,
+      "col_count": 9,
+      "has_merged_cells": false
+    }
+  ],
+  "plain_text": "MILTON LIFECARE PVT. LTD\nHOUSE NO.B32/14B-1- GROUND FLOOR SAKET NAGAR, BHELUPUR VARANASI SADAR VARANASI (UP)-221005\nPhone : 05424507882,8237551771,8188884475 E-Mail : Varanasi@miltonlifecare.co.in\nSTOCK & SALES ANALYSIS (PULSE PHRAMACEUTICAL S(NUCLEUS)) 01-08-2026 - 31-08-2026\nPURCHASE DETAIL :-\nMARG ERP NANO Rs.5550 | Manage Stock,Accounts,GST,Barcodeing | Call 7080806835,09792976835,09919010090",
+  "metadata": {
+    "file_name": "NUC-VARANASI-BM_UPVNS07_sales_WhatsApp Image 2026-09-04 at 08_2026_09_04_08_30_47.jpeg",
+    "file_path": "D:\\TEST\\backend\\input\\NUC-VARANASI-BM_UPVNS07_sales_WhatsApp Image 2026-09-04 at 08_2026_09_04_08_30_47.jpeg",
+    "file_size": 105164,
+    "file_extension": ".jpeg",
+    "processed_at": "2026-09-17 15:29:41.172956",
+    "extraction_time_ms": 26129
+  }
+}

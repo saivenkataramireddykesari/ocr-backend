@@ -1,0 +1,137 @@
+{
+  "file_name": "IMP-KOLKATA-BM_WBKSP01_sales_RANI_2026_05_08_22_12_23.pdf",
+  "document_type": "STOCK & SALES ANALYSIS",
+  "company_name": "RANI TRADERS",
+  "date": "01-04-2026 - 30-04-2026",
+  "tables": [
+    {
+      "table_name": "PULSE [IMPETUS]",
+      "columns": [
+        "ITEM DESCRIPTION",
+        "UNIT/SUB-DESCRIPTION",
+        "OPENING QTY.",
+        "OPENING VALUE",
+        "RECEIPT QTY.",
+        "RECEIPT VALUE",
+        "ISSUE QTY.",
+        "ISSUE VALUE",
+        "CLOSING QTY.",
+        "CLOSING VALUE",
+        "DUMP QTY.",
+        "DUMP M.EXP"
+      ],
+      "rows": [
+        [
+          "BEMPALIP RS",
+          "",
+          "10",
+          "3600.00",
+          "-",
+          "0.00",
+          "-",
+          "0.00",
+          "10",
+          "3600.00",
+          "10",
+          "8/27"
+        ],
+        [
+          "DEKSEL CD (SINGLE)",
+          "5ML",
+          "35",
+          "2272.55",
+          "40",
+          "2597.20",
+          "30",
+          "2102.88",
+          "45",
+          "2921.85",
+          "-",
+          "9/27"
+        ],
+        [
+          "GLIFLODIA 10",
+          "10'S",
+          "20",
+          "1272.80",
+          "-",
+          "0.00",
+          "-",
+          "0.00",
+          "20",
+          "1272.80",
+          "20",
+          "8/26"
+        ],
+        [
+          "GLIFLODIA 5",
+          "10'S",
+          "10",
+          "488.60",
+          "-",
+          "0.00",
+          "-",
+          "0.00",
+          "10",
+          "488.60",
+          "10",
+          "8/26"
+        ],
+        [
+          "PROVEN EF 100",
+          "14'S",
+          "5",
+          "1722.85",
+          "20",
+          "6891.40",
+          "5",
+          "1876.01",
+          "20",
+          "6891.40",
+          "-",
+          "4/27"
+        ],
+        [
+          "PROVEN EF 50",
+          "14'S",
+          "9",
+          "1735.74",
+          "-",
+          "0.00",
+          "-",
+          "0.00",
+          "9",
+          "1735.74",
+          "9",
+          "4/27"
+        ],
+        [
+          "TOTAL",
+          "",
+          "89",
+          "11092.54",
+          "60",
+          "9488.60",
+          "35",
+          "3978.89",
+          "114",
+          "16910.39",
+          "0",
+          ""
+        ]
+      ],
+      "row_count": 7,
+      "col_count": 12,
+      "has_merged_cells": false
+    }
+  ],
+  "plain_text": "AA-88, PRAFULLA KANAN (WEST), KESTOPUR, KOLKATA-700101. TAN NO. CALS51186C & BCDA MEMB.NO.CLE/1799\nPhone : 9831222229 E-Mail : ranitraders.kolkata@gmail.com\nGSTIN : 19AMAPM5378D1ZY LST No. : 712237",
+  "metadata": {
+    "file_name": "IMP-KOLKATA-BM_WBKSP01_sales_RANI_2026_05_08_22_12_23.pdf",
+    "file_path": "D:\\TEST\\backend\\input\\IMP-KOLKATA-BM_WBKSP01_sales_RANI_2026_05_08_22_12_23.pdf",
+    "file_size": 6476,
+    "file_extension": ".pdf",
+    "processed_at": "2026-09-09 15:54:31.347913",
+    "extraction_time_ms": 31772
+  }
+}

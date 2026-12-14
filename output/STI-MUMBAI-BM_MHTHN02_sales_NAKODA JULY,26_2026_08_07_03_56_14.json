@@ -1,0 +1,130 @@
+{
+  "file_name": "stock_statement.pdf",
+  "document_type": "STOCK STATEMENT",
+  "company_name": "NAKODA ENTERPRISES",
+  "date": "01/Aug/2026",
+  "tables": [
+    {
+      "table_name": "Stock Statement Details",
+      "columns": [
+        "PRODUCT DESCRIPTION",
+        "PACKING",
+        "OPSTK",
+        "PURCH",
+        "SALE",
+        "SALE VAL",
+        "IN/OT",
+        "STOCK",
+        "STK VAL",
+        "JUL",
+        "JUN",
+        "STK120",
+        "EXP3M"
+      ],
+      "rows": [
+        [
+          "PULSE PHARMACEUTICALS PVT LTD",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "MELSOMA HD SYP",
+          "100 ML",
+          "15",
+          "0",
+          "0",
+          "0",
+          "0",
+          "15",
+          "7429",
+          "",
+          "",
+          "15",
+          ""
+        ],
+        [
+          "PRENURA- D 50/20",
+          "10 TAB",
+          "10",
+          "0",
+          "0",
+          "0",
+          "0",
+          "10",
+          "1036",
+          "",
+          "",
+          "10",
+          ""
+        ],
+        [
+          "PRENURA- D 75/20",
+          "10 TAB",
+          "9",
+          "0",
+          "0",
+          "0",
+          "0",
+          "9",
+          "1421",
+          "",
+          "",
+          "9",
+          ""
+        ],
+        [
+          "Division Total",
+          "",
+          "",
+          "",
+          "",
+          "0",
+          "",
+          "",
+          "9885 S",
+          "",
+          "9885 E",
+          "",
+          "0"
+        ],
+        [
+          "Total",
+          "",
+          "",
+          "",
+          "",
+          "0",
+          "",
+          "",
+          "9885 S",
+          "",
+          "9885 E",
+          "",
+          "0"
+        ]
+      ],
+      "row_count": 6,
+      "col_count": 13,
+      "has_merged_cells": false
+    }
+  ],
+  "plain_text": "STOCK STATEMENT\nNAKODA ENTERPRISES\n1 Ashirwad Krupa Building\nAdvocate Pradhan Road Charai\nThane - 400601 (Maharashtra)\n2544 55 10\nWeb Site :\nEmail : nakoda.thane@yahoo.in\nTO : PULSE PHARMACEUTICALS -STIMULUS\n- 0 (Maharashtra)\nMobile : 0\nEmail : sbm1.mumbai@pulsepharma.net\nDLNo. : 20-B-TNZ(1)412107 21-B-TNZ-(1)412109\nGSTIN : 27ADFPG7702D1ZX\nFSSAI No. : 11516014001190\nDLNo. :\nGSTIN :\nFrom Date : 01/Aug/2026 To Date : 01/Aug/2026\nPRODUCT DESCRIPTION PACKING OPSTK PURCH SALE SALE VAL IN/OT STOCK STK VAL JUL JUN STK120 EXP3M\nPULSE PHARMACEUTICALS PVT LTD\nMELSOMA HD SYP 100 ML 15 0 0 0 0 15 7429 15\nPRENURA- D 50/20 10 TAB 10 0 0 0 0 10 1036 10\nPRENURA- D 75/20 10 TAB 9 0 0 0 0 9 1421 9\nDivision Total 0 9885 S 9885 E 0\nEnd Of Report Total 0 9885 S 9885 E 0\nThis PDF Report is created from Medica Ultimate. For software enquiry contact +91-022-47474747, 9750000648/658, 9702074265 Page No. 1",
+  "metadata": {
+    "file_name": "STI-MUMBAI-BM_MHTHN02_sales_NAKODA JULY,26_2026_08_07_03_56_14.pdf",
+    "file_path": "D:\\TEST\\backend\\input\\STI-MUMBAI-BM_MHTHN02_sales_NAKODA JULY,26_2026_08_07_03_56_14.pdf",
+    "file_size": 18834,
+    "file_extension": ".pdf",
+    "processed_at": "2026-12-11 11:46:58.959938",
+    "extraction_time_ms": 6511
+  }
+}

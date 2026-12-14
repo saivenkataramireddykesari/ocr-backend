@@ -1,0 +1,175 @@
+{
+  "file_name": "IMP-HYDERABAD-BM_TSHYD06_sales_DIVYA STMT_2026_09_06_15_05_04.pdf",
+  "document_type": "SAS Summary Report",
+  "company_name": "DIVYA PHARMA DISTRIBUTORS",
+  "date": "",
+  "tables": [
+    {
+      "table_name": "",
+      "columns": [
+        "Sl.No",
+        "Code",
+        "Item",
+        "Pack",
+        "Op.Qty",
+        "Pur.Qty",
+        "Sale.Qty",
+        "Bal"
+      ],
+      "rows": [
+        [
+          "",
+          "",
+          "Manufacturer : PULSE-IMPETUS",
+          "",
+          "10,580.16",
+          "11,173.00",
+          "9,587.76",
+          "12,165.40"
+        ],
+        [
+          "1",
+          "I06578",
+          "BEMPALIP RS TAB",
+          "10`S",
+          "27",
+          "0",
+          "0",
+          "27"
+        ],
+        [
+          "2",
+          "58748",
+          "BEMPALIP TAB",
+          "10`S",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "3",
+          "59546",
+          "DEKSEL CD NANO SYRUP 5X5ML",
+          "5X5ML",
+          "0",
+          "30",
+          "26",
+          "4"
+        ],
+        [
+          "4",
+          "I00288",
+          "NEXOVIA D5/10",
+          "J10`S",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "5",
+          "I00805",
+          "NEXOVIA M2.5MG",
+          "10`S",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "6",
+          "60854",
+          "PROVEN EF 100 TAB 14S",
+          "14`S",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "7",
+          "60855",
+          "PROVEN EF 200 TAB 14S",
+          "7`S",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "8",
+          "60853",
+          "PROVEN EF 50 TAB 14S",
+          "14`S",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "9",
+          "59017",
+          "THROMBOXAN 2.5MG TAB",
+          "10`S",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "10",
+          "59018",
+          "THROMBOXAN 5MG TAB",
+          "10`S",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "11",
+          "I02150",
+          "TOFAXEN 11 XR TABS 10S",
+          "10S",
+          "6",
+          "10",
+          "8",
+          "8"
+        ],
+        [
+          "12",
+          "I02152",
+          "TOFAXEN 2% OINT 15G",
+          "15G",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "13",
+          "I02151",
+          "TOFAXEN 5 TABS 10S",
+          "10S",
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      ],
+      "row_count": 14,
+      "col_count": 8,
+      "has_merged_cells": false
+    }
+  ],
+  "plain_text": "Mfac SAS Summary Report Seller: DIVYA PHARMA DISTRIBUTORS GR ,1ST & 2ND ,FLOOR , 2-3-689,695 695/1/A ,ZINDA TILISMATH NGR RD LAL BAGH AMBERPET,HYDERABAD-500013, Phone- 756999317,0,9849021150,HYDERABAD-500013",
+  "metadata": {
+    "file_name": "IMP-HYDERABAD-BM_TSHYD06_sales_DIVYA STMT_2026_09_06_15_05_04.pdf",
+    "file_path": "D:\\TEST\\backend\\input\\IMP-HYDERABAD-BM_TSHYD06_sales_DIVYA STMT_2026_09_06_15_05_04.pdf",
+    "file_size": 2568,
+    "file_extension": ".pdf",
+    "processed_at": "2026-09-17 10:41:59.344554",
+    "extraction_time_ms": 35423
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "file_name": "STI-VIJAYAWADA-BM_APGNT02_sales_Vijayas sity Aug Guntur_2026_09_16_11_07_14.pdf",
+  "document_type": "STOCK AND SALES STATEMENT",
+  "company_name": "VIJAYAS SITY MEDICAL CORPORATION",
+  "date": "01/Aug/2026 TO 31/Aug/2026",
+  "tables": [
+    {
+      "table_name": "Value Summary",
+      "columns": [
+        "Description",
+        "Value"
+      ],
+      "rows": [
+        [
+          "Opening Value",
+          "1,590.78"
+        ],
+        [
+          "Purchase",
+          "39,146.00"
+        ],
+        [
+          "Sales",
+          "32,115.01"
+        ],
+        [
+          "Closing Value",
+          "1,590.78"
+        ]
+      ],
+      "row_count": 4,
+      "col_count": 2,
+      "has_merged_cells": false
+    },
+    {
+      "table_name": "Item-wise Stock Details",
+      "columns": [
+        "Item Name",
+        "Pack",
+        "Opening",
+        "Received",
+        "Issued",
+        "Closing"
+      ],
+      "rows": [
+        [
+          "PULSE PHARMA(STIMULUS)",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "DEKSEL-ND SYP",
+          "5ML",
+          "0.00",
+          "390.00",
+          "390.00",
+          "0.00"
+        ],
+        [
+          "HISTAVERT 16 TAB",
+          "15's",
+          "4.00",
+          "0.00",
+          "0.00",
+          "4.00"
+        ],
+        [
+          "HISTAVERT-8 TAB",
+          "15;S",
+          "19.00",
+          "180.00",
+          "180.00",
+          "19.00"
+        ],
+        [
+          "GroupTotal :",
+          "",
+          "1,590.78",
+          "39,146.00",
+          "32,115.01",
+          "1,590.78"
+        ]
+      ],
+      "row_count": 5,
+      "col_count": 6,
+      "has_merged_cells": false
+    }
+  ],
+  "plain_text": "VIJAYAS SITY MEDICAL CORPORATION\nD.NO.9-11-13,Snjeevani Nilayam,Shop no.41,Kothapet, Guntur\nSTOCK AND SALES STATEMENT FROM 01/Aug/2026 TO 31/Aug/2026",
+  "metadata": {
+    "file_name": "STI-VIJAYAWADA-BM_APGNT02_sales_Vijayas sity Aug Guntur_2026_09_16_11_07_14.pdf",
+    "file_path": "D:\\TEST\\backend\\input\\STI-VIJAYAWADA-BM_APGNT02_sales_Vijayas sity Aug Guntur_2026_09_16_11_07_14.pdf",
+    "file_size": 13396,
+    "file_extension": ".pdf",
+    "processed_at": "2026-09-30 15:34:23.094732",
+    "extraction_time_ms": 17708
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "file_name": "GLA-SILIGURI-BM_WBSLG02_sales_RUCHI MEDICO SILIGURI_2026_08_03_13_27_27.jpg",
+  "document_type": "Sales & Stock Statement",
+  "company_name": "M/S RUCHI MEDICO",
+  "date": "Aug 1,2026",
+  "tables": [
+    {
+      "table_name": "Product Stock Details",
+      "columns": [
+        "PRODUCT NAME",
+        "PACKING",
+        "Op.Bal. Qty.",
+        "Receipt Qty.",
+        "Total Qty.",
+        "Issue Qty.",
+        "Closing Balance"
+      ],
+      "rows": [
+        [
+          "ARIXIB-MR",
+          "10'S",
+          "45",
+          "0",
+          "45",
+          "0",
+          "45"
+        ],
+        [
+          "DENCIUM ND3",
+          "10'S",
+          "59",
+          "90",
+          "149",
+          "53",
+          "96"
+        ],
+        [
+          "PRENURA MNT",
+          "10'S",
+          "47",
+          "0",
+          "47",
+          "0",
+          "47"
+        ],
+        [
+          "PROAXEN TAB",
+          "10'S",
+          "39",
+          "0",
+          "39",
+          "3",
+          "36"
+        ],
+        [
+          "SARCOPEX",
+          "10*14GM",
+          "3",
+          "0",
+          "3",
+          "0",
+          "3"
+        ],
+        [
+          "VASONEURON TAB",
+          "10'S",
+          "60",
+          "90",
+          "150",
+          "69",
+          "81"
+        ],
+        [
+          "VOLTANEURON DN TAB",
+          "10'S",
+          "2",
+          "1",
+          "3",
+          "0",
+          "3"
+        ],
+        [
+          "TOTAL",
+          "",
+          "42849",
+          "27968",
+          "70818",
+          "21280",
+          "51352"
+        ]
+      ],
+      "row_count": 8,
+      "col_count": 7,
+      "has_merged_cells": false
+    }
+  ],
+  "plain_text": "Page No. 1\n30/26,SISIR BHADURI SARANI,KHUDIRAMPALLY\nSales & Stock Statement(From 01/07/2026 Upto 31/07/2026)\nPULSE PHARMACEUTICAL PVT.LTD.\n*****",
+  "metadata": {
+    "file_name": "GLA-SILIGURI-BM_WBSLG02_sales_RUCHI MEDICO SILIGURI_2026_08_03_13_27_27.jpg",
+    "file_path": "D:\\TEST\\backend\\input\\GLA-SILIGURI-BM_WBSLG02_sales_RUCHI MEDICO SILIGURI_2026_08_03_13_27_27.jpg",
+    "file_size": 24970,
+    "file_extension": ".jpg",
+    "processed_at": "2026-10-08 14:52:56.226804",
+    "extraction_time_ms": 12715
+  }
+}

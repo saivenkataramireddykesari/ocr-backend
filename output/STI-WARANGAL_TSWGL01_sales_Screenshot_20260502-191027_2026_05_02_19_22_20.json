@@ -1,0 +1,181 @@
+{
+  "file_name": "Stock & Sales Stat...",
+  "document_type": "PULSE STRIMULUS STOCK & SALES STATEMENT",
+  "company_name": "GEETHANJALI MEDICALS",
+  "date": "01-04-2026 - 30-04-2026",
+  "tables": [
+    {
+      "table_name": "PULSE STRIMULUS STOCK & SALES STATEMENT",
+      "columns": [
+        "PRODUCT CODE",
+        "PRODUCT DESCRIPTION",
+        "OPENING STOCK",
+        "OPENING VALUE",
+        "RECEIVE QUANTITY",
+        "RECEIVE VALUE",
+        "ISSUE QUANTITY",
+        "ISSUE VALUE",
+        "CLOSING STOCK",
+        "CLOSING VALUE"
+      ],
+      "rows": [
+        [
+          "SS079",
+          "ACTIVMOD 100 MG TAB 10 S",
+          "18",
+          "1890",
+          "20",
+          "2100",
+          "13",
+          "1060.7",
+          "25",
+          "2625"
+        ],
+        [
+          "UR016",
+          "DEKSEL ND SYP 5ML",
+          "660",
+          "42853.8",
+          "600",
+          "38958",
+          "400",
+          "21724.36",
+          "860",
+          "55839.8"
+        ],
+        [
+          "PL007",
+          "HISTAVERT 16 MG TAB 15 S",
+          "106",
+          "13765.16",
+          "204",
+          "26491.44",
+          "95",
+          "10836.16",
+          "215",
+          "27919.9"
+        ],
+        [
+          "PL008",
+          "HISTAVERT 24 MG TAB 10 S",
+          "15",
+          "1456.05",
+          "90",
+          "8736.3",
+          "36",
+          "3074.01",
+          "69",
+          "6697.83"
+        ],
+        [
+          "PL006",
+          "HISTAVERT 8 MG TAB 15 S",
+          "21",
+          "1100.4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "21",
+          "1100.4"
+        ],
+        [
+          "UR021",
+          "HISTAVERT OD 48 MG TAB 10 S",
+          "48",
+          "9566.3",
+          "20",
+          "3985.96",
+          "12",
+          "2214.3",
+          "56",
+          "11160.69"
+        ],
+        [
+          "UR023",
+          "MELSOMA HD 100ML",
+          "38",
+          "16937.36",
+          "0",
+          "0",
+          "10",
+          "4432.4",
+          "28",
+          "12480.16"
+        ],
+        [
+          "TP047",
+          "PRENURA D 50/20 TAB 10 S",
+          "65",
+          "6059.82",
+          "30",
+          "2796.84",
+          "26",
+          "2009.26",
+          "69",
+          "6432.73"
+        ],
+        [
+          "TP048",
+          "PRENURA D 75/20 MG TAB 10 S",
+          "40",
+          "5682.8",
+          "0",
+          "0",
+          "0",
+          "0",
+          "40",
+          "5682.8"
+        ],
+        [
+          "PS1014",
+          "PRENURA NT TAB 10 S",
+          "80",
+          "11520",
+          "0",
+          "0",
+          "43",
+          "4999.89",
+          "37",
+          "5328"
+        ],
+        [
+          "PE095",
+          "PRENURA PLUS CAP 10 S",
+          "13",
+          "1312.09",
+          "50",
+          "5046.5",
+          "0",
+          "0",
+          "63",
+          "6358.59"
+        ],
+        [
+          "TOTAL",
+          "",
+          "1104",
+          "112143.78",
+          "1014",
+          "88115.04",
+          "635",
+          "50351.08",
+          "1483",
+          "141625.9"
+        ]
+      ],
+      "row_count": 12,
+      "col_count": 10,
+      "has_merged_cells": false
+    }
+  ],
+  "plain_text": "Stock & Sales Stat... Exit Full Screen GEETHANJALI MEDICALS D.NO:8-12-148/6, D S TEMPLE STREET, WARANGAL - 506002 Phone : 0870-3569941 ,8341755781,9849445173 E-Mail : geethanjalimedicals2002@gmail.com D.L.No. : 596 & 562/AP/WA(U)/2002/W PULSE STRIMULUS STOCK & SALES STATEMENT 01-04-2026 - 30-04-2026 MARG ERP NANO for Chemist Rs.5550 | Stock,Accounts,GST,Expiry | Online Purchase Import | Call 9885111746,9885020804",
+  "metadata": {
+    "file_name": "STI-WARANGAL_TSWGL01_sales_Screenshot_20260502-191027_2026_05_02_19_22_20.png",
+    "file_path": "D:\\TEST\\backend\\input\\STI-WARANGAL_TSWGL01_sales_Screenshot_20260502-191027_2026_05_02_19_22_20.png",
+    "file_size": 300743,
+    "file_extension": ".png",
+    "processed_at": "2026-09-11 09:24:04.986264",
+    "extraction_time_ms": 23766
+  }
+}

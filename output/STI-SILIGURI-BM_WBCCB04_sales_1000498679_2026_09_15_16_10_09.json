@@ -1,0 +1,70 @@
+{
+  "file_name": "STI-SILIGURI-BM_WBCCB04_sales_1000498679_2026_09_15_16_10_09.jpg",
+  "document_type": "Sales & Stock Statement",
+  "company_name": "PATHAK AGENCIES",
+  "date": "Sep 1,2026",
+  "tables": [
+    {
+      "table_name": "PULSE PHARMA Sales & Stock Statement",
+      "columns": [
+        "PRODUCT NAME",
+        "PACKING",
+        "Op Bal Qty",
+        "Receipt Qty",
+        "Total Qty",
+        "Issue Qty",
+        "Closing Balance"
+      ],
+      "rows": [
+        [
+          "PRENURANT",
+          "10S",
+          "81",
+          "0",
+          "81",
+          "0",
+          "81"
+        ],
+        [
+          "SOLUPY 150ML",
+          "150ML",
+          "5",
+          "0",
+          "5",
+          "0",
+          "5"
+        ],
+        [
+          "TOTAL",
+          "",
+          "15398",
+          "0",
+          "15398",
+          "0",
+          "15398"
+        ],
+        [
+          "GRAND TOTAL",
+          "",
+          "15398",
+          "0",
+          "15398",
+          "0",
+          "15398"
+        ]
+      ],
+      "row_count": 4,
+      "col_count": 7,
+      "has_merged_cells": false
+    }
+  ],
+  "plain_text": "1:57 03:45 \u2022 5G 81 \u2190 You 1 minute ago Download Share Edit More options Reply \u2764\ufe0f \ud83d\ude02 \ud83d\ude0a eSWIF (1) PATHAK AGENCIES 01/09/2026-27 (Active User:ADMIN Internet:Active User Rights:Yes Access:Yes) 19AAHFP6111P1Z4 Sales Purchase Adjustments GST Reports Queries Analysis Accounts System Utility Administrator Help Exit Sales & Stock Statement (From 01/08/2026 Upto 31/08/2026) First Prev Page Next Page Last GoTo Print Print Setup Email WhatsApp Close Page No. 1 R. R. N. ROAD NARASINGHA DIGHI BYE LANE COOCHBEHAR Sep 1,2026 PULSE PHARMA Powered By SwiERP for Retail Distribution & Chain Stores Press <Alt> to activate Menu; No Client Server Mode-Server Not Defined Server IPAddress US 16.3 100",
+  "metadata": {
+    "file_name": "STI-SILIGURI-BM_WBCCB04_sales_1000498679_2026_09_15_16_10_09.jpg",
+    "file_path": "D:\\TEST\\backend\\input\\STI-SILIGURI-BM_WBCCB04_sales_1000498679_2026_09_15_16_10_09.jpg",
+    "file_size": 102629,
+    "file_extension": ".jpg",
+    "processed_at": "2026-09-30 15:35:34.863221",
+    "extraction_time_ms": 28501
+  }
+}

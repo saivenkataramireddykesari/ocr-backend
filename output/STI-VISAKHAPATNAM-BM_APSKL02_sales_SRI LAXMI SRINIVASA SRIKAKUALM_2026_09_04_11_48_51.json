@@ -1,0 +1,168 @@
+{
+  "file_name": "STI-VISAKHAPATNAM-BM_APSKL02_sales_SRI LAXMI SRINIVASA SRIKAKUALM_2026_09_04_11_48_51.xlsx",
+  "document_type": "Excel Spreadsheet",
+  "company_name": null,
+  "date": null,
+  "tables": [
+    {
+      "table_name": "Sheet1",
+      "columns": [
+        "item_name",
+        "op_stock",
+        "op_value",
+        "rec_qty",
+        "rec_value",
+        "iss_qty",
+        "iss_value",
+        "clos_qty",
+        "clos_value"
+      ],
+      "rows": [
+        [
+          "",
+          "0",
+          "0.0",
+          "0",
+          "0.0",
+          "0",
+          "0.0",
+          "0",
+          "0.0"
+        ],
+        [
+          "",
+          "0",
+          "0.0",
+          "0",
+          "0.0",
+          "0",
+          "0.0",
+          "0",
+          "0.0"
+        ],
+        [
+          "",
+          "0",
+          "0.0",
+          "0",
+          "0.0",
+          "0",
+          "0.0",
+          "0",
+          "0.0"
+        ],
+        [
+          "",
+          "0",
+          "0.0",
+          "0",
+          "0.0",
+          "0",
+          "0.0",
+          "0",
+          "0.0"
+        ],
+        [
+          "",
+          "0",
+          "0.0",
+          "0",
+          "0.0",
+          "0",
+          "0.0",
+          "0",
+          "0.0"
+        ],
+        [
+          "",
+          "0",
+          "0.0",
+          "0",
+          "0.0",
+          "0",
+          "0.0",
+          "0",
+          "0.0"
+        ],
+        [
+          "BRIVALEX 25 10S",
+          "12",
+          "738.2399999999999",
+          "0",
+          "0.0",
+          "0",
+          "0.0",
+          "12",
+          "738.2399999999999"
+        ],
+        [
+          "BRIVALEX 50 10S",
+          "28",
+          "3239.8799999999997",
+          "0",
+          "0.0",
+          "0",
+          "0.0",
+          "28",
+          "3239.8799999999997"
+        ],
+        [
+          "DEKSEL ND 1*5ML 1*5ML",
+          "70",
+          "4545.099999999999",
+          "0",
+          "0.0",
+          "0",
+          "0.0",
+          "70",
+          "4545.099999999999"
+        ],
+        [
+          "PRENURA NT 10S",
+          "-3",
+          "-432.0",
+          "60",
+          "9072.0",
+          "28",
+          "4480.0",
+          "29",
+          "4176.0"
+        ],
+        [
+          "PRENURA PLUS 10S",
+          "53",
+          "5349.29",
+          "60",
+          "6358.599999999999",
+          "48",
+          "5382.719999999999",
+          "65",
+          "6560.45"
+        ],
+        [
+          "TOTAL",
+          "160",
+          "13440.509999999998",
+          "120",
+          "15430.599999999999",
+          "76",
+          "9862.72",
+          "204",
+          "19259.67"
+        ]
+      ],
+      "row_count": 12,
+      "col_count": 9,
+      "has_merged_cells": false
+    }
+  ],
+  "plain_text": "Excel file with 1 sheet(s):\n\nSheet: Sheet1\nRows: 12, Columns: 9\nColumn names: item_name, op_stock, op_value, rec_qty, rec_value, iss_qty, iss_value, clos_qty, clos_value\n",
+  "metadata": {
+    "file_name": "STI-VISAKHAPATNAM-BM_APSKL02_sales_SRI LAXMI SRINIVASA SRIKAKUALM_2026_09_04_11_48_51.xlsx",
+    "file_path": "D:\\TEST\\backend\\input\\STI-VISAKHAPATNAM-BM_APSKL02_sales_SRI LAXMI SRINIVASA SRIKAKUALM_2026_09_04_11_48_51.xlsx",
+    "file_size": 9616,
+    "file_extension": ".xlsx",
+    "processed_at": "2026-09-30 15:42:19.870954",
+    "extraction_time_ms": 53
+  }
+}

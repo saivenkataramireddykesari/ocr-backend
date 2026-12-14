@@ -1,0 +1,65 @@
+{
+  "file_name": "IMP-HYDERABAD-BM_TSHYD11_sales_MARUTI STMT_2026_09_06_15_00_33.jpg",
+  "document_type": "STOCK AND SALES STATEMENT",
+  "company_name": "MARUTHI DISTRIBUTOR",
+  "date": "31/08/2026",
+  "tables": [
+    {
+      "table_name": "Product Sales and Stock Details",
+      "columns": [
+        "Product Name",
+        "Packing",
+        "Jun",
+        "Jul",
+        "SALE",
+        "STOCK"
+      ],
+      "rows": [
+        [
+          "PULSE-IMPTUS",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "BEMPALIP 180MG TABS",
+          "10`S",
+          "",
+          "",
+          "",
+          "10"
+        ],
+        [
+          "DEKSEL 60K CD NANO (S/F) SYP",
+          "5X5ML",
+          "12",
+          "13",
+          "45",
+          "71"
+        ],
+        [
+          "Total (G1)",
+          "",
+          "",
+          "",
+          "45",
+          "81"
+        ]
+      ],
+      "row_count": 4,
+      "col_count": 6,
+      "has_merged_cells": false
+    }
+  ],
+  "plain_text": "MARUTHI DISTRIBUTOR\nPAN No : AAQFM1086L GSTIN No : 36AAQFM1086L1ZQ\nSTOCK AND SALES STATEMENT\nFrom Date : 01/08/2026 Upto Date : 31/08/2026\nMFGR : PULSE-IMPTUS\nSALE : 15227.47 STOCK : 24901.55 EXSTK : 1947.90 STK120 : 22400.85 LZSTK : 2176.05\nProduct Name Packing Jun Jul SALE STOCK\nPULSE-IMPTUS\nBEMPALIP 180MG TABS 10`S 10\nDEKSEL 60K CD NANO (S/F) SYP 5X5ML 12 13 45 71\nTotal (G1) 45 81\nPURC : 1851 SALE : 15227 STOCK : 24902 STK120 : 22401 LZSTK : 2176\nGRAND TOTAL 45 81\nPURC : 1851 SALE : 15227 STOCK : 24902 STK120 : 22401 LZSTK : 2176\nDSTK : Days Stock on 3 Month Sale : -2 No Sale No Stock, -1 No Sale, 0 No Stock, Rest Days\nPage No. 1 (End of Report) (2 records) For Maruthi Distributor\nMedica Ultimate (+91-022-4747-4747)\nAuthorised Signatory\nPrinted by Hari Kumar[11] on 05-Sep-2026 12:55 PM From Desktop-Ti4Clq8 System",
+  "metadata": {
+    "file_name": "IMP-HYDERABAD-BM_TSHYD11_sales_MARUTI STMT_2026_09_06_15_00_33.jpg",
+    "file_path": "D:\\TEST\\backend\\input\\IMP-HYDERABAD-BM_TSHYD11_sales_MARUTI STMT_2026_09_06_15_00_33.jpg",
+    "file_size": 333481,
+    "file_extension": ".jpg",
+    "processed_at": "2026-09-30 15:37:29.143457",
+    "extraction_time_ms": 107163
+  }
+}

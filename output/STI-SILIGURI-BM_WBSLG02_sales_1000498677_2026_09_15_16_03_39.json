@@ -1,0 +1,142 @@
+{
+  "file_name": "STI-SILIGURI-BM_WBSLG02_sales_1000498677_2026_09_15_16_03_39.jpg",
+  "document_type": "Sales & Stock Statement",
+  "company_name": "M/S RUCHI MEDICO",
+  "date": "01/08/2026 Upto 31/08/2026",
+  "tables": [
+    {
+      "table_name": "Product Sales and Stock Details",
+      "columns": [
+        "PRODUCT NAME",
+        "PACKING",
+        "Op.Bal. Qty.",
+        "Receipt Qty.",
+        "Total Qty.",
+        "Issue Qty.",
+        "Closing Balance"
+      ],
+      "rows": [
+        [
+          "ACTIVMOD 100 TAB",
+          "10'S",
+          "0",
+          "20",
+          "20",
+          "0",
+          "20"
+        ],
+        [
+          "ACTIVMOD 200 TAB",
+          "10'S",
+          "0",
+          "20",
+          "20",
+          "0",
+          "20"
+        ],
+        [
+          "DEKSEL ND",
+          "5X5ML",
+          "210",
+          "240",
+          "450",
+          "181",
+          "269"
+        ],
+        [
+          "HISTAVERT-16",
+          "15'S",
+          "20",
+          "0",
+          "20",
+          "0",
+          "20"
+        ],
+        [
+          "HISTAVERT-24",
+          "15'S",
+          "14",
+          "0",
+          "14",
+          "0",
+          "14"
+        ],
+        [
+          "HISTAVERT-8",
+          "15'S",
+          "12",
+          "0",
+          "12",
+          "0",
+          "12"
+        ],
+        [
+          "MELSOMA 12ML SPRAY",
+          "12 ML",
+          "17",
+          "0",
+          "17",
+          "0",
+          "17"
+        ],
+        [
+          "MELSOMA HD 100ML",
+          "100ML",
+          "41",
+          "0",
+          "41",
+          "15",
+          "26"
+        ],
+        [
+          "PRENURA NT",
+          "10'S",
+          "15",
+          "0",
+          "15",
+          "0",
+          "15"
+        ],
+        [
+          "PRENURA PLUS CAPS",
+          "10'S",
+          "12",
+          "0",
+          "12",
+          "0",
+          "12"
+        ],
+        [
+          "SOLUFY 150ML",
+          "150ml",
+          "47",
+          "60",
+          "107",
+          "36",
+          "71"
+        ],
+        [
+          "TOTAL",
+          "",
+          "131986",
+          "115734",
+          "247720",
+          "85692",
+          "162107"
+        ]
+      ],
+      "row_count": 12,
+      "col_count": 7,
+      "has_merged_cells": false
+    }
+  ],
+  "plain_text": "1:57 03:36 You 1 minute ago 5G 81 30/26,SISIR BHADURI SARANI,KHUDIRAMPALLY Page No.1 Sep 1,2026 PULSE PHARMACEUTICAL PVT.LTD. ***** Ruchi August Reply",
+  "metadata": {
+    "file_name": "STI-SILIGURI-BM_WBSLG02_sales_1000498677_2026_09_15_16_03_39.jpg",
+    "file_path": "D:\\TEST\\backend\\input\\STI-SILIGURI-BM_WBSLG02_sales_1000498677_2026_09_15_16_03_39.jpg",
+    "file_size": 129335,
+    "file_extension": ".jpg",
+    "processed_at": "2026-09-18 10:13:50.788580",
+    "extraction_time_ms": 41096
+  }
+}

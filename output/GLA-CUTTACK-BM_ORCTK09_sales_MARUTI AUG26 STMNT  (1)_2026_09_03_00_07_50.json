@@ -1,0 +1,55 @@
+{
+  "file_name": "document",
+  "document_type": "Stock And Sales",
+  "company_name": "MARUTI AGENCY",
+  "date": "From 01-09-2020 To 31-03-2021",
+  "tables": [
+    {
+      "table_name": "Stock Report",
+      "columns": [
+        "Div Name",
+        "Product_name",
+        "OpenQty",
+        "Opening Stock Value",
+        "PURCH(F)",
+        "VALUE",
+        "SALQTY",
+        "Sale",
+        "CLOSING VALUE(F)",
+        "CLOSING(F)",
+        "HR Name",
+        "Batch",
+        "Expiry"
+      ],
+      "rows": [
+        [
+          "RILSE GLADIS",
+          "ALPHA NEURON",
+          "0.00",
+          "0.00",
+          "0.00",
+          "0.00",
+          "0.00",
+          "0.00",
+          "0.00",
+          "0.00",
+          "PULSE PHARMACEUTICALS PVT LTD",
+          "ALN1023D",
+          "30-11-2024"
+        ]
+      ],
+      "row_count": 1,
+      "col_count": 13,
+      "has_merged_cells": false
+    }
+  ],
+  "plain_text": "",
+  "metadata": {
+    "file_name": "GLA-CUTTACK-BM_ORCTK09_sales_MARUTI AUG26 STMNT  (1)_2026_09_03_00_07_50.pdf",
+    "file_path": "D:\\TEST\\backend\\input\\GLA-CUTTACK-BM_ORCTK09_sales_MARUTI AUG26 STMNT  (1)_2026_09_03_00_07_50.pdf",
+    "file_size": 215067,
+    "file_extension": ".pdf",
+    "processed_at": "2026-09-17 15:28:03.538627",
+    "extraction_time_ms": 39010
+  }
+}

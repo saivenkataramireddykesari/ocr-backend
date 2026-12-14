@@ -1,0 +1,72 @@
+{
+  "file_name": "GLA-BARDHAMAN-BM_WBHGL05_sales_PULSE (1)_2026_05_09_18_04_45.pdf",
+  "document_type": "Stock and Sales Mfac Group Wise Report",
+  "company_name": "ECONOMIC MEDICAL STORES",
+  "date": "01-Apr-26 to 30-Apr-26",
+  "tables": [
+    {
+      "table_name": "Stock and Sales Mfac Group Wise Report",
+      "columns": [
+        "Item",
+        "Pack",
+        "Op.",
+        "Pur",
+        "SP",
+        "Sale",
+        "SS",
+        "Br",
+        "Cr",
+        "Db",
+        "Adj",
+        "Bal.",
+        "BVal",
+        "SVal",
+        "Order"
+      ],
+      "rows": [
+        [
+          "Manufacturer Group:",
+          "100320 PULSE PHARMACEUTICALS PVT LTD",
+          "",
+          "",
+          "",
+          "( PULSE PHARMACEUTICALS )",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "ACTIVMOD 100 10S",
+          "10S",
+          "",
+          "",
+          "",
+          "0",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "0"
+        ]
+      ],
+      "row_count": 2,
+      "col_count": 15,
+      "has_merged_cells": false
+    }
+  ],
+  "plain_text": "\n--- Page 2 ---\nECONOMIC MEDICAL STORES\n19/2 PANCHANAN TALA STREET, RISHRA, RISHRA, Phone - 9875340482 // 8902415374,HOOGHLY-712248\n\nStock and Sales Mfac Group Wise Report ----- From date 01-Apr-26 to 30-Apr-26\nItem Pack Op. Pur SP Sale SS Br Cr Db Adj Bal. BVal SVal Order\nManufacturer Group: 100320 PULSE PHARMACEUTICALS PVT LTD ( PULSE PHARMACEUTICALS )\nPROVEN EF 50 14S 14S 7 0 7 1500 0\nSAFEGUARD SR 15S 15S 20 7 13 2633 1418\nSAFEGUARD 50MG 10' S 10' S 0 0 0 0\nSAFEGUARD 75MG 10' S 10' S 0 0 0 0\nSAFEGUARD SR 15S 15S 0 0 0 0\nTHROMBOXAN 2.5 10S 10S 0 0 0 0\nTHROMBOXAN 5 10S 10S 10 0 10 1593 0\nVOLTANEURON DN 10S 10S 12 2 10 2164 433\nXGESIC LA UNSUI 10 10 0 10 20 1707 0\nXTRACAL CT TAB 15' S 15' S 39 10 29 6069 2093\nXTRACAL HD TAB 10' S 10' S 119 39 80 10914 4979\nXTRACAL K2 TAB 10' S 10' S 0 0 0 0\nXTRACAL TAB 15' S 15' S 0 0 0 0\n\nFor Manufacturer Group : PULSE PHARMACEUTICALS PVT LTD\nOpening Val.: 1,61,726.11 Purchase: 768.10 Credit : .00\nClosing Val.: 1,10,025.96 Adj : 853.40 Branch : .00\nSales : 53,012.50 Sales (Mar): 1,218.58 Sales (Feb): .00\n\nPrinted Using PharmAssist From C-Square.\nReport Date : 06-May-26 15:58:03 Page 2 of 3\n\n--- Page 3 ---\nECONOMIC MEDICAL STORES\n19/2 PANCHANAN TALA STREET, RISHRA, RISHRA, Phone - 9875340482 // 8902415374,HOOGHLY-712248\n\nStock and Sales Mfac Group Wise Report ----- From date 01-Apr-26 to 30-Apr-26\nItem Pack Op. Pur SP Sale SS Br Cr Db Adj Bal. BVal SVal Order\nManufacturer Group: 100320 PULSE PHARMACEUTICALS PVT LTD ( PULSE PHARMACEUTICALS PVT LTD )\nDEKSEL SPRAY 1000IU 15 15ML 5 1 4 1229 307\nGLIFLODIA 10 10S 10S 10 0 10 707 0\nGLIFLODIA 5 10S 10S 10 0 10 543 0\nHISTAVERT OD 48MG 10S 10S 40 0 40 8857 0\nNEXPAR 100ML 100ML 10 0 10 525 0\nPRENURA 75 14'S 14'S 10 0 10 1036 0\nPRENURA-M 14'S 14'S 9 0 9 1228 0\nXTRACAL MD 10S 10S 7 7 0 0 1902\nXTRACAL P 200ML 200ML 49 0 49 6685 0\nXTRACAL PM TAB 10' S 10' S 43 1 42 6816 162\nZOLSOMA 10MG 10' S 10' S 0 0 0 0\nZOLSOMA 5MG 10' S 10' S 0 0 0 0\n\nFor Manufacturer Group : PULSE PHARMACEUTICALS PVT LTD\nOpening Val.: 29,997.47 Purchase: .00 Credit : .00\nClosing Val.: 27,625.58 Adj : .00 Branch : .00\nSales : 2,371.89 Sales (Mar): .00 Sales (Feb): .00\n\nOpening Val.: 1,91,723.58 Purchase: 768.10 Credit : .00\nClosing Val.: 1,37,651.54 Adj : 853.40 Branch : .00\nSales : 55,384.39 Sales (Mar): 1,218.58 Sales (Feb): .00\n\nPrinted Using PharmAssist From C-Square.\nReport Date : 06-May-26 15:58:03 Page 3 of 3",
+  "metadata": {
+    "file_name": "GLA-BARDHAMAN-BM_WBHGL05_sales_PULSE (1)_2026_05_09_18_04_45.pdf",
+    "file_path": "D:\\TEST\\backend\\input\\GLA-BARDHAMAN-BM_WBHGL05_sales_PULSE (1)_2026_05_09_18_04_45.pdf",
+    "file_size": 199605,
+    "file_extension": ".pdf",
+    "processed_at": "2026-09-09 15:56:54.623459",
+    "extraction_time_ms": 68052
+  }
+}

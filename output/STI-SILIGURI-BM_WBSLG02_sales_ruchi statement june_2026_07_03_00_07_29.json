@@ -1,0 +1,124 @@
+{
+  "file_name": "STI-SILIGURI-BM_WBSLG02_sales_ruchi statement june_2026_07_03_00_07_29.pdf",
+  "document_type": "Sales & Stock Statement",
+  "company_name": "M/S RUCHI MEDICO",
+  "date": "Jun 30,2026",
+  "tables": [
+    {
+      "table_name": "Product Stock Details for PULSE PHARMACEUTICAL PVT.LTD.",
+      "columns": [
+        "PRODUCT NAME",
+        "PACKING",
+        "Op.Bal. Qty.",
+        "Receipt Qty.",
+        "Total Qty.",
+        "Issue Qty.",
+        "Closing Balance"
+      ],
+      "rows": [
+        [
+          "DEKSEL ND",
+          "5X5ML",
+          "57",
+          "0",
+          "57",
+          "37",
+          "20"
+        ],
+        [
+          "HISTAVERT-16",
+          "15'S",
+          "16",
+          "0",
+          "16",
+          "8",
+          "8"
+        ],
+        [
+          "HISTAVERT-24",
+          "15'S",
+          "20",
+          "0",
+          "20",
+          "0",
+          "20"
+        ],
+        [
+          "HISTAVERT-8",
+          "15'S",
+          "12",
+          "0",
+          "12",
+          "0",
+          "12"
+        ],
+        [
+          "MELSOMA 12ML SPRAY",
+          "12 ML",
+          "18",
+          "0",
+          "18",
+          "0",
+          "18"
+        ],
+        [
+          "MELSOMA HD 100ML",
+          "100ML",
+          "9",
+          "30",
+          "39",
+          "21",
+          "18"
+        ],
+        [
+          "PRENURA NT",
+          "10'S",
+          "15",
+          "0",
+          "15",
+          "0",
+          "15"
+        ],
+        [
+          "PRENURA PLUS CAPS",
+          "10'S",
+          "18",
+          "0",
+          "18",
+          "3",
+          "15"
+        ],
+        [
+          "SOLUFY 150ML",
+          "150ml",
+          "0",
+          "26",
+          "26",
+          "6",
+          "20"
+        ],
+        [
+          "TOTAL",
+          "",
+          "37432",
+          "24975",
+          "62407",
+          "26405",
+          "36983"
+        ]
+      ],
+      "row_count": 10,
+      "col_count": 7,
+      "has_merged_cells": false
+    }
+  ],
+  "plain_text": "30/26,SISIR BHADURI SARANI,KHUDIRAMPALLY\nPage No.1\nSales & Stock Statement(From 01/06/2026 Upto 30/06/2026)\nPULSE PHARMACEUTICAL PVT.LTD.\n*****",
+  "metadata": {
+    "file_name": "STI-SILIGURI-BM_WBSLG02_sales_ruchi statement june_2026_07_03_00_07_29.pdf",
+    "file_path": "D:\\TEST\\backend\\input\\STI-SILIGURI-BM_WBSLG02_sales_ruchi statement june_2026_07_03_00_07_29.pdf",
+    "file_size": 366432,
+    "file_extension": ".pdf",
+    "processed_at": "2026-10-08 16:17:52.637468",
+    "extraction_time_ms": 23611
+  }
+}

@@ -1,0 +1,190 @@
+{
+  "file_name": "NUC-HYDERABAD-2-BM_TSSEC03_sales_Om Pharma Inc - HYD_2026_08_14_10_55_14.Pdf",
+  "document_type": "Stock & Sales Statement",
+  "company_name": "OM PHARMA INC.",
+  "date": "01/07/2026 To 31/07/2026",
+  "tables": [
+    {
+      "table_name": "Stock & Sales Statement",
+      "columns": [
+        "Product Name",
+        "Packing",
+        "O.Stk",
+        "Purc",
+        "Tot",
+        "Sale",
+        "Qoh",
+        "Value",
+        "Age"
+      ],
+      "rows": [
+        [
+          "ADENOXYL HB",
+          "10",
+          "209",
+          "0",
+          "209",
+          "26",
+          "183",
+          "10258.30",
+          "188"
+        ],
+        [
+          "DEKSEL KIDS NANO DROPS",
+          "15 ML",
+          "576",
+          "800",
+          "1376",
+          "634",
+          "742",
+          "116594.41",
+          "9"
+        ],
+        [
+          "DEKSEL NEO (PURPLE)",
+          "5X5ML",
+          "1641",
+          "6500",
+          "8141",
+          "4526",
+          "3615",
+          "275730.71",
+          "9"
+        ],
+        [
+          "DEKSEL SPRAY",
+          "1000iu",
+          "71",
+          "0",
+          "71",
+          "0",
+          "71",
+          "23798.86",
+          "100"
+        ],
+        [
+          "GYNAXCIN INJ",
+          "1 ML",
+          "106",
+          "130",
+          "236",
+          "103",
+          "133",
+          "34536.97",
+          "9"
+        ],
+        [
+          "KINDERMOL ORAL SOLUTION",
+          "60 ML",
+          "480",
+          "960",
+          "1440",
+          "660",
+          "780",
+          "55028.61",
+          "16"
+        ],
+        [
+          "MHR BIO TAB",
+          "15",
+          "1",
+          "0",
+          "1",
+          "0",
+          "1",
+          "172.13",
+          "188"
+        ],
+        [
+          "MHR TAB",
+          "15",
+          "350",
+          "300",
+          "650",
+          "212",
+          "438",
+          "56487.90",
+          "9"
+        ],
+        [
+          "NEXPAR SYP",
+          "100 ML",
+          "-68",
+          "0",
+          "-68",
+          "9",
+          "-77",
+          "-3148.86",
+          "434"
+        ],
+        [
+          "XTRACAL",
+          "15",
+          "314",
+          "0",
+          "314",
+          "178",
+          "136",
+          "12656.67",
+          "38"
+        ],
+        [
+          "XTRACAL HD",
+          "15",
+          "312",
+          "360",
+          "672",
+          "312",
+          "360",
+          "38675.88",
+          "9"
+        ],
+        [
+          "XTRACAL MD",
+          "10",
+          "169",
+          "150",
+          "319",
+          "155",
+          "164",
+          "45671.24",
+          "9"
+        ],
+        [
+          "XTRACAL P SYP",
+          "200ML",
+          "185",
+          "440",
+          "625",
+          "283",
+          "342",
+          "44087.56",
+          "9"
+        ],
+        [
+          "XTRACAL PM",
+          "10",
+          "146",
+          "120",
+          "266",
+          "102",
+          "164",
+          "23897.98",
+          "26"
+        ]
+      ],
+      "row_count": 14,
+      "col_count": 9,
+      "has_merged_cells": false
+    }
+  ],
+  "plain_text": "OM PHARMA INC.\nStock & Sales Statement\nFrom 01/07/2026 To 31/07/2026 Page : 1\nProduct Name Packing O.Stk Purc Tot Sale Qoh Value Age\nCompany : PULSE NUCLES DIV\nADENOXYL HB 10 209 0 209 26 183 10258.30 188\nDEKSEL KIDS NANO DROPS 15 ML 576 800 1376 634 742 116594.41 9\nDEKSEL NEO (PURPLE) 5X5ML 1641 6500 8141 4526 3615 275730.71 9\nDEKSEL SPRAY 1000iu 71 0 71 0 71 23798.86 100\nGYNAXCIN INJ 1 ML 106 130 236 103 133 34536.97 9\nKINDERMOL ORAL SOLUTION 60 ML 480 960 1440 660 780 55028.61 16\nMHR BIO TAB 15 1 0 1 0 1 172.13 188\nMHR TAB 15 350 300 650 212 438 56487.90 9\nNEXPAR SYP 100 ML -68 0 -68 9 -77 -3148.86 434\nXTRACAL 15 314 0 314 178 136 12656.67 38\nXTRACAL HD 15 312 360 672 312 360 38675.88 9\nXTRACAL MD 10 169 150 319 155 164 45671.24 9\nXTRACAL P SYP 200ML 185 440 625 283 342 44087.56 9\nXTRACAL PM 10 146 120 266 102 164 23897.98 26\nOpening Value : 0.00 Sale Value : 677199.54\nPurchase Value : 886254.18 Closing Value : 734448.38\nGenerated in PROFITMAKER software, Daxinsoft Technologies, Hyd, Phone: 040-23569880, Email: info@daxinsoft.com",
+  "metadata": {
+    "file_name": "NUC-HYDERABAD-2-BM_TSSEC03_sales_Om Pharma Inc - HYD_2026_08_14_10_55_14.Pdf",
+    "file_path": "D:\\TEST\\backend\\input\\NUC-HYDERABAD-2-BM_TSSEC03_sales_Om Pharma Inc - HYD_2026_08_14_10_55_14.Pdf",
+    "file_size": 19479,
+    "file_extension": ".pdf",
+    "processed_at": "2026-12-08 16:14:07.425327",
+    "extraction_time_ms": 14973
+  }
+}

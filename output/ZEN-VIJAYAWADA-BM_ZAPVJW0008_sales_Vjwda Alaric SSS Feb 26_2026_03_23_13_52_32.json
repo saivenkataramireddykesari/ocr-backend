@@ -1,0 +1,190 @@
+{
+  "file_name": "ZEN-VIJAYAWADA-BM_ZAPVJW0008_sales_Vjwda Alaric SSS Feb 26_2026_03_23_13_52_32.xlsx",
+  "document_type": "Excel Spreadsheet",
+  "company_name": null,
+  "date": null,
+  "tables": [
+    {
+      "table_name": "Sheet1",
+      "columns": [
+        "Unnamed: 0",
+        "Unnamed: 1",
+        "Unnamed: 2",
+        "Unnamed: 3",
+        "Unnamed: 4",
+        "Unnamed: 5",
+        "Unnamed: 6",
+        "Unnamed: 7",
+        "Unnamed: 8"
+      ],
+      "rows": [
+        [
+          "",
+          "",
+          "",
+          "Alaric, Vijayawada Stock & Sales Statement Feb '26",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "Product",
+          "Rate",
+          "Opening",
+          "Receipts",
+          "Issued",
+          "Closing"
+        ],
+        [
+          "",
+          "",
+          "",
+          "Canwel",
+          "670.58",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "Copewel CC",
+          "808.47",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "Copewel DC",
+          "579.05",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "Copewel Hepa",
+          "609.56",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "Copewel HP",
+          "640.68",
+          "0",
+          "",
+          "",
+          "0"
+        ],
+        [
+          "",
+          "",
+          "",
+          "Copewel HPC",
+          "853.63",
+          "0",
+          "",
+          "",
+          "0"
+        ],
+        [
+          "",
+          "",
+          "",
+          "Copewel Lite",
+          "792.61",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "",
+          "",
+          "",
+          "Copewel RC",
+          "518.03",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "Gradual",
+          "481.5",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "Proteinus",
+          "338.98",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "",
+          "",
+          "",
+          "Wholesome",
+          "414.66",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "Total",
+          "",
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      ],
+      "row_count": 14,
+      "col_count": 9,
+      "has_merged_cells": false
+    }
+  ],
+  "plain_text": "Excel file with 1 sheet(s):\n\nSheet: Sheet1\nRows: 14, Columns: 9\nColumn names: Unnamed: 0, Unnamed: 1, Unnamed: 2, Unnamed: 3, Unnamed: 4, Unnamed: 5, Unnamed: 6, Unnamed: 7, Unnamed: 8\n",
+  "metadata": {
+    "file_name": "ZEN-VIJAYAWADA-BM_ZAPVJW0008_sales_Vjwda Alaric SSS Feb 26_2026_03_23_13_52_32.xlsx",
+    "file_path": "D:\\TEST\\backend\\input\\ZEN-VIJAYAWADA-BM_ZAPVJW0008_sales_Vjwda Alaric SSS Feb 26_2026_03_23_13_52_32.xlsx",
+    "file_size": 9687,
+    "file_extension": ".xlsx",
+    "processed_at": "2026-09-03 15:01:16.371418",
+    "extraction_time_ms": 85
+  }
+}

@@ -1,0 +1,469 @@
+{
+  "file_name": "STI-WARANGAL_TSWGL02_sales_Screenshot_20260502-193010_2026_05_02_19_33_10.png",
+  "document_type": "Stock & Sales Statement",
+  "company_name": "SRI SRI MEDICALS",
+  "date": "01/04/2026 To 30/04/2026",
+  "tables": [
+    {
+      "table_name": "Product Sales Data",
+      "columns": [
+        "Product Name",
+        "Packing",
+        "O.Stk",
+        "Purc",
+        "Tot",
+        "Sale",
+        "Qoh",
+        "Value",
+        "Age"
+      ],
+      "rows": [
+        [
+          "Company :PULSE (STIMULUS)",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "ACTIVMOD 100MG TAB",
+          "10`S",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0.00",
+          "610"
+        ],
+        [
+          "ACTIVMOD 200MG TAB",
+          "10`S",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0.00",
+          "1288"
+        ],
+        [
+          "AMCALM 100MG TAB",
+          "10`S",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0.00",
+          "2"
+        ],
+        [
+          "AMCALM 200MG TAB",
+          "10`S",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0.00",
+          "2"
+        ],
+        [
+          "AMCALM 25MG TAB",
+          "10`S",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0.00",
+          "2"
+        ],
+        [
+          "AMCALM 400MG TAB",
+          "15`S",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0.00",
+          "2"
+        ],
+        [
+          "AMCALM 50MG TAB",
+          "10`S",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0.00",
+          "2"
+        ],
+        [
+          "BRIVALEX 100",
+          "15`S",
+          "30",
+          "0",
+          "30",
+          "0",
+          "30",
+          "7327.85",
+          "131"
+        ],
+        [
+          "BRIVALEX 25MG TAB",
+          "15`S",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0.00",
+          "1615"
+        ],
+        [
+          "BRIVALEX 50MG TAB",
+          "15`S",
+          "30",
+          "0",
+          "30",
+          "13",
+          "17",
+          "3109.65",
+          "154"
+        ],
+        [
+          "BRIVALEX 75MG TAB",
+          "15`S",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0.00",
+          "1004"
+        ],
+        [
+          "BRIVALEX SYRUP",
+          "100ML",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0.00",
+          "1424"
+        ],
+        [
+          "DEKSEL ND 60000IU SOLUTION",
+          "5ML",
+          "891",
+          "900",
+          "1791",
+          "750",
+          "1041",
+          "70228.00",
+          "3"
+        ],
+        [
+          "EPINEXT 1GM TAB",
+          "10`S",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0.00",
+          "733"
+        ],
+        [
+          "EPINEXT 250MG TAB",
+          "10`S",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0.00",
+          "1424"
+        ],
+        [
+          "EPINEXT 500MG TAB",
+          "10`S",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0.00",
+          "1424"
+        ],
+        [
+          "EPINEXT SYRUP",
+          "100ML",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0.00",
+          "1424"
+        ],
+        [
+          "HISTAVERT 16MG TAB",
+          "15`S",
+          "121",
+          "0",
+          "121",
+          "2",
+          "119",
+          "16155.07",
+          "92"
+        ],
+        [
+          "HISTAVERT 24 TAB",
+          "10`S",
+          "9",
+          "0",
+          "9",
+          "0",
+          "9",
+          "917.31",
+          "131"
+        ],
+        [
+          "HISTAVERT 8MG",
+          "15`S",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0.00",
+          "519"
+        ],
+        [
+          "HISTAVERT OD 48",
+          "10`S",
+          "0",
+          "40",
+          "40",
+          "0",
+          "40",
+          "8370.18",
+          "3"
+        ],
+        [
+          "LEXADEP 10MG TAB",
+          "10S",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0.00",
+          "6084"
+        ],
+        [
+          "LEXADEP 20MG TAB",
+          "10S",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0.00",
+          "2"
+        ],
+        [
+          "LEXADEP 5 TAB",
+          "10S",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0.00",
+          "2"
+        ],
+        [
+          "LEXADEP AX TAB",
+          "10`S",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0.00",
+          "5872"
+        ],
+        [
+          "MELSOMA HD 100ML",
+          "100ML",
+          "17",
+          "0",
+          "17",
+          "0",
+          "17",
+          "7956.10",
+          "215"
+        ],
+        [
+          "MELSOMA NANO SPRAY",
+          "12ML",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0.00",
+          "580"
+        ],
+        [
+          "PRENURA D 50/20",
+          "10`S",
+          "40",
+          "0",
+          "40",
+          "0",
+          "40",
+          "3914.82",
+          "269"
+        ],
+        [
+          "PRENURA D 75/20",
+          "10`S",
+          "40",
+          "0",
+          "40",
+          "0",
+          "40",
+          "5966.94",
+          "269"
+        ],
+        [
+          "PRENURA NT TAB",
+          "10`S",
+          "0",
+          "30",
+          "30",
+          "0",
+          "30",
+          "4536.00",
+          "3"
+        ],
+        [
+          "PRENURA PLUS CAP",
+          "10`S",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0.00",
+          "4079"
+        ],
+        [
+          "VAT CR 200",
+          "10`S",
+          "150",
+          "0",
+          "150",
+          "0",
+          "150",
+          "4999.05",
+          "307"
+        ],
+        [
+          "VAT CR 300",
+          "10`S",
+          "146",
+          "0",
+          "146",
+          "0",
+          "146",
+          "8252.14",
+          "154"
+        ],
+        [
+          "VAT CR 500",
+          "10`S",
+          "85",
+          "0",
+          "85",
+          "0",
+          "85",
+          "7451.48",
+          "154"
+        ]
+      ],
+      "row_count": 35,
+      "col_count": 9,
+      "has_merged_cells": false
+    },
+    {
+      "table_name": "Financial Summary",
+      "columns": [
+        "Label1",
+        "Value1",
+        "Label2",
+        "Value2"
+      ],
+      "rows": [
+        [
+          "Opening Value",
+          "111884.86",
+          "Sale Value",
+          "44432.03"
+        ],
+        [
+          "Purchase Value",
+          "70728.60",
+          "Closing Value",
+          "149184.59"
+        ]
+      ],
+      "row_count": 2,
+      "col_count": 4,
+      "has_merged_cells": false
+    },
+    {
+      "table_name": "Grand Total Summary",
+      "columns": [
+        "Label",
+        "Total_O.Stk",
+        "Total_Purc",
+        "Total_Sale",
+        "Total_Qoh"
+      ],
+      "rows": [
+        [
+          "Grand Total",
+          "111884.86",
+          "70728.60",
+          "44432.03",
+          "149184.59"
+        ]
+      ],
+      "row_count": 1,
+      "col_count": 5,
+      "has_merged_cells": false
+    }
+  ],
+  "plain_text": "Page : 1\nGenerated in PROFITMAKER software,Daxinsoft Technologies,Hyd,Phone: 040-23569880, Email: info@daxinsoft.com",
+  "metadata": {
+    "file_name": "STI-WARANGAL_TSWGL02_sales_Screenshot_20260502-193010_2026_05_02_19_33_10.png",
+    "file_path": "D:\\TEST\\backend\\input\\STI-WARANGAL_TSWGL02_sales_Screenshot_20260502-193010_2026_05_02_19_33_10.png",
+    "file_size": 249938,
+    "file_extension": ".png",
+    "processed_at": "2026-09-10 17:08:03.962314",
+    "extraction_time_ms": 38062
+  }
+}

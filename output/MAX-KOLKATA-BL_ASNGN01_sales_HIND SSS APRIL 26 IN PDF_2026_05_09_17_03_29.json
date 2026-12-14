@@ -1,0 +1,423 @@
+{
+  "file_name": "MAX-KOLKATA-BL_ASNGN01_sales_HIND SSS APRIL 26 IN PDF_2026_05_09_17_03_29.pdf",
+  "document_type": "STOCK & SALES ANALYSIS",
+  "company_name": "HIND PHARMACEUTICAL DISTRIB",
+  "date": "01-04-2026",
+  "tables": [
+    {
+      "table_name": "PULSE PHARMA (GLADIUS)",
+      "columns": [
+        "ITEM DESCRIPTION",
+        "OPENING STOCK",
+        "OPENING QTY.",
+        "PURCHASE FREE",
+        "S/R QTY.",
+        "S/R FREE",
+        "REPL/",
+        "OTHER"
+      ],
+      "rows": [
+        [
+          "ALPHANEURON TAB.",
+          "10'S",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "ARIXIB-90 TAB",
+          "10'S",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "ARIXIB-MR TAB",
+          "10'S",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "DENCIUM ND3 CAP",
+          "10'S",
+          "3",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "PRENURA MNT CAP",
+          "10'S",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "PRENURA NT TAB.",
+          "10'S",
+          "2",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "PRENURA PLUS TAB.",
+          "10'S",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "PRENURA-75 CAP",
+          "14'S",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "PRENURA-M TAB",
+          "14'S",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "PROAXEN",
+          "10'S",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "Quantity",
+          "5",
+          "",
+          "0",
+          "",
+          "0",
+          "",
+          "0"
+        ],
+        [
+          "Value in Rs.",
+          "",
+          "",
+          "0",
+          "",
+          "0",
+          "",
+          "0"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "574",
+          "",
+          "0",
+          "",
+          "0",
+          "",
+          ""
+        ]
+      ],
+      "row_count": 14,
+      "col_count": 8,
+      "has_merged_cells": false
+    },
+    {
+      "table_name": "PULSE PHARMA (MAXIMUS)",
+      "columns": [
+        "ITEM DESCRIPTION",
+        "OPENING STOCK",
+        "OPENING QTY.",
+        "PURCHASE FREE",
+        "S/R QTY.",
+        "S/R FREE",
+        "REPL/",
+        "OTHER"
+      ],
+      "rows": [
+        [
+          "ACICROL SYP",
+          "170ML",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "ACICROL-O SYP",
+          "170ML",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "BAKBONE",
+          "15'S",
+          "11",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "BAKWEL A TAB",
+          "10'S",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "BAKWEL AP TAB.",
+          "10'S",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "DEKSEL 60000 SYP",
+          "5 ML",
+          "1155",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "DEKSEL SPRAY 2000IU",
+          "15 ML",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "ENZOY CAPS",
+          "10'S",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "ENZOY LIQUID.",
+          "100 ML",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "IMECTIN 12 MG TAB",
+          "10'S",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "KNEE FLEX CAP",
+          "10'S",
+          "13",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "NEXPAR LA TAB",
+          "15'S",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "SAFEGUARD 75 MG TAB",
+          "10'S",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "SAFEGUARD SR CAP",
+          "15'S",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "TOFAXEN 11 XR TAB",
+          "10'S",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "TOFAXEN 2% OINT.",
+          "15GM",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "TOFAXEN 5 TAB",
+          "10'S",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "VOLTANEURON DN TAB.",
+          "10'S",
+          "8",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "XGESIC LA TAB.",
+          "15'S",
+          "10",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "XTRACAL CT TAB",
+          "15'S",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "XTRACAL K2 TAB.",
+          "10'S",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "Quantity",
+          "1197",
+          "",
+          "0",
+          "",
+          "0",
+          "",
+          "0"
+        ],
+        [
+          "Value in Rs.",
+          "",
+          "",
+          "0",
+          "",
+          "0",
+          "",
+          "0"
+        ]
+      ],
+      "row_count": 23,
+      "col_count": 8,
+      "has_merged_cells": false
+    }
+  ],
+  "plain_text": "HIND PHARMACEUTICAL DISTRIB\nM. D. ROAD, NAGAON (ASSAM) - 782001\nPhone : 9435508355/9101745801/03672-2548\nSTOCK & SALES ANALYSIS 01-04-2026 - 3\nPULSE PHARMA (GLADIUS)\nPULSE PHARMA (MAXIMUS)\n--- Page 2 ---\n87770 0 0\n\nPULSE PHARMA (NUCLEUS)\nADENOXYL RED TAB 10'S 0 0 0 0 0\nDEKSEL AD 5ML 0 0 0 0 0\nDEKSEL KID NANO DROPS. 15 ML 53 0 0 0 0\nDEKSEL NEO SYP 5 ML 195 0 0 0 0\nDEKSEL SPARY 1000IU 1'S 0 0 0 0 0\nMHR BIO TAB. 15'S 0 0 0 0 0\nMHR TAB 15'S 0 0 0 0 0\nNEW ADENOXYL HB TAB 10'S 55 0 0 0 0\nNEXPAR SYP 120 ML 6 0 0 0 0\nWOW MOM CHOCOLATE 200GM 0 0 0 0 0\nWOW MOM POWDER 200 GM 0 0 0 0 0\nXTRACAL CAP 15'S 0 0 0 0 0\nXTRACAL HD TAB. 10'S 0 0 0 0 0\n\nQuantity 1511 0 0 0\nValue in Rs. 0 0 0\n111221 0 0\nContinued\n\nHIND PHARMACEUTICAL DISTRIBUTORS\nPage\n\nSTOCK & SALES ANALYSIS\nITEM DESCRIPTION OPENING PURCHASE S/R REPL/\nSTOCK QTY. FREE QTY. FREE OTHER\n\nXTRACAL HD TAB. 15'S 0 0 0 0 0\nXTRACAL MD TAB 10'S 0 0 0 0 0\nXTRACAL P SYP. 200 ML 0 0 0 0 0\nXTRACAL PM TAB. 10'S 55 0 0 0 0\nXTRACAL TAB. 10'S 0 0 0 0 0\n\nQuantity 364 0 0 0\nValue in Rs. 0 0 0\n28567 0 0\n\nPULSE PHARMA (STIMULUS)\nAMCALM 100 TAB 10'S 0 0 0 0 0\nAMCALM 200 TAB. 10'S 0 0 0 0 0\nAMCALM 400 TAB 10'S 0 0 0 0 0\nAMCALM 50 TAB 10'S 0 0 0 0 0\nBRIVALEX 100 TAB 5'S 0 0 0 0 0\nBRIVALEX SYP 100ML 0 0 0 0 0\nEMBOXAN 2.5 TAB 10'S 0 0 0 0 0\nEMBOXAN 5 TAB 10'S 0 0 0 0 0\nEPINEXT 1GM TAB 10'S 0 0 0 0 0\nEPINEXT 500 TAB 10'S 0 0 0 0 0\n\n--- Page 3 ---\nEPINEXT SYP 100ML 0 0 0 0 0\nHISTAVERT 16MG TAB 15'S 0 0 0 0 0\nHISTAVERT 24 TAB. 10'S 0 0 0 0 0\nLEXADEP AX TAB 10'S 0 0 0 0 0\nLEXADEP AX TAB. 10'S 0 0 0 0 0\nMELSOMA ORAL NANO SPARY 12ML 0 0 0 0 0\nNEW VAT CR 200 TAB 10'S 0 0 0 0 0\nNEW VAT CR 300 TAB 10'S 0 0 0 0 0\nZOLSOMA 10MG TAB 10'S 0 0 0 0 0\nZOLSOMA 5MG TAB 10'S 0 0 0 0 0\nQuantity 0 0 0 0\nValue in Rs. 0 0\n0\nQuantity 1566 0 0 0 0\nValue in Rs. 0 0\n116911 0 0\nPrint HEALTH QRCODE on BILL & Earn | MARG ERP NANO Rs.5550 | Click Photo & Import Bill | Call 9127072344\n\n--- Page 4 ---\nUTORS\n78\n0-04-2026\n\nTOTAL SALES STOCK P/R REPL/ CLOSING\nSTOCK QTY. FREE SAMPLE T/F OTHER STOCK\n\n0 0 0 0 0 0 0\n0 0 0 0 0 0 0\n0 0 0 0 0 0 0\n3 0 0 0 0 0 3\n0 0 0 0 0 0 0\n2 1 0 0 0 0 1\n0 0 0 0 0 0 0\n0 0 0 0 0 0 0\n0 0 0 0 0 0 0\n0 0 0 0 0 0 0\n5 1 0 0 0 0 4\n146 0 0 442\n574 0 0 0\n\n0 0 0 0 0 0 0\n0 0 0 0 0 0 0\n11 0 0 0 0 0 11\n0 0 0 0 0 0 0\n0 0 0 0 0 0 0\n1155 160 5 0 0 0 990\n0 0 0 0 0 0 0\n0 0 0 0 0 0 0\n0 0 0 0 0 0 0\n0 0 0 0 0 0 0\n13 0 0 0 0 0 13\n0 0 0 0 0 0 0\n0 0 0 0 0 0 0\n0 0 0 0 0 0 0\n0 0 0 0 0 0 0\n0 0 0 0 0 0 0\n0 0 0 0 0 0 0\n0 0 0 0 0 0 0\n8 0 0 0 0 0 8\n10 0 0 0 0 0 10\n0 0 0 0 0 0 0\n0 0 0 0 0 0 0\n1197 160 5 0 0 0 1032\n12696 0 0 77057\n\n32\n\n--- Page 5 ---\n87770 325 0 0\n\n0 0 0 0 0 0 0\n0 0 0 0 0 0 0\n53 3 0 0 0 0 50\n195 0 0 0 0 0 195\n0 0 0 0 0 0 0\n0 0 0 0 0 0 0\n0 0 0 0 0 0 0\n55 0 0 0 0 0 55\n6 0 0 0 0 0 6\n0 0 0 0 0 0 0\n0 0 0 0 0 0 0\n0 0 0 0 0 0 0\n0 0 0 0 0 0 0\n\n1511 164 5 0 0 0 1342\n13251 0 0 100027\n111221 325 0 0\n0.00\n\nNo. 2\n\nTOTAL SALES STOCK P/R REPL/ CLOSING\nSTOCK QTY. FREE SAMPLE T/F OTHER STOCK\n\n0 0 0 0 0 0 0\n0 0 0 0 0 0 0\n0 0 0 0 0 0 0\n55 0 0 0 0 0 55\n0 0 0 0 0 0 0\n364 3 0 0 0 0 361\n409 0 0 28218\n28567 0 0 0\n\n0 0 0 0 0 0 0\n0 0 0 0 0 0 0\n0 0 0 0 0 0 0\n0 0 0 0 0 0 0\n0 0 0 0 0 0 0\n0 0 0 0 0 0 0\n0 0 0 0 0 0 0\n0 0 0 0 0 0 0\n0 0 0 0 0 0 0\n0 0 0 0 0 0 0\n0 0 0 0 0 0 0\n\n--- Page 6 ---\n0 0 0 0 0 0 0 0\n0 0 0 0 0 0 0 0\n0 0 0 0 0 0 0 0\n0 0 0 0 0 0 0 0\n0 0 0 0 0 0 0 0\n0 0 0 0 0 0 0 0\n0 0 0 0 0 0 0 0\n0 0 0 0 0 0 0 0\n0 0 0 0 0 0 0 0\n0 0 0 0 0 0 0 0\n0 0 0 0 0 0 0 0\n0 0 0 0 0 0 0 0\n0 0 0 0 0 0 0 0\n0 0 0 0 0 0 0 0\n0 0 0 0 0 0 0 0\n0 0 0 0 0 0 0 0\n0 0 0 0 0 0 0 0\n0 0 0 0 0 0 0 0\n0 0 0 0 0 0 0 0\n0 0 0 0 0 0 0 0\n0 0 0 ",
+  "metadata": {
+    "file_name": "MAX-KOLKATA-BL_ASNGN01_sales_HIND SSS APRIL 26 IN PDF_2026_05_09_17_03_29.pdf",
+    "file_path": "D:\\TEST\\backend\\input\\MAX-KOLKATA-BL_ASNGN01_sales_HIND SSS APRIL 26 IN PDF_2026_05_09_17_03_29.pdf",
+    "file_size": 96756,
+    "file_extension": ".pdf",
+    "processed_at": "2026-09-04 10:52:38.372690",
+    "extraction_time_ms": 223711
+  }
+}

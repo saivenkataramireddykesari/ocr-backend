@@ -1,0 +1,88 @@
+{
+  "file_name": "NUC-SILIGURI-BM_WBSLG02_sales_RUCHI MEDICAL JULY 26_2026_08_03_22_08_19.jpeg",
+  "document_type": "Sales & Stock Statement",
+  "company_name": "M/S RUCHI MEDICO",
+  "date": "Aug 3,2026",
+  "tables": [
+    {
+      "table_name": "PULSE PHARMACEUTICAL PVT.LTD.",
+      "columns": [
+        "PRODUCT NAME",
+        "PACKING",
+        "Op.Bal. Qty.",
+        "Receipt Qty.",
+        "Total Qty.",
+        "Issue Qty.",
+        "Closing Balance"
+      ],
+      "rows": [
+        [
+          "DEKSEL NANO DROPS",
+          "15ML",
+          "60",
+          "12",
+          "72",
+          "24",
+          "48"
+        ],
+        [
+          "DEKSEL NEO SYP",
+          "5 x5ml",
+          "30",
+          "30",
+          "60",
+          "15",
+          "45"
+        ],
+        [
+          "NEXPAR SYP 100ML",
+          "100 ML",
+          "6",
+          "0",
+          "6",
+          "0",
+          "6"
+        ],
+        [
+          "XTRACAL HD 15'S",
+          "15 'S",
+          "1",
+          "0",
+          "1",
+          "0",
+          "1"
+        ],
+        [
+          "XTRACAL PM",
+          "10'S",
+          "106",
+          "2",
+          "108",
+          "41",
+          "67"
+        ],
+        [
+          "TOTAL",
+          "",
+          "35143",
+          "12602",
+          "47746",
+          "15044",
+          "33152"
+        ]
+      ],
+      "row_count": 6,
+      "col_count": 7,
+      "has_merged_cells": false
+    }
+  ],
+  "plain_text": "30/26,SISIR BHADURI SARANI,KHUDIRAMPALLY\nPage No.1\nFrom 01/07/2026 Upto 31/07/2026\n*****",
+  "metadata": {
+    "file_name": "NUC-SILIGURI-BM_WBSLG02_sales_RUCHI MEDICAL JULY 26_2026_08_03_22_08_19.jpeg",
+    "file_path": "D:\\TEST\\backend\\input\\NUC-SILIGURI-BM_WBSLG02_sales_RUCHI MEDICAL JULY 26_2026_08_03_22_08_19.jpeg",
+    "file_size": 47276,
+    "file_extension": ".jpeg",
+    "processed_at": "2026-10-08 14:51:54.957169",
+    "extraction_time_ms": 28090
+  }
+}

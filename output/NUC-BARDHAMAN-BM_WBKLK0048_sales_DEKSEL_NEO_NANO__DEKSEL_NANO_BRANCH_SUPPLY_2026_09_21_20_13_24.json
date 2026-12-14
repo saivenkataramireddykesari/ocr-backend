@@ -1,0 +1,449 @@
+{
+  "file_name": "NUC-BARDHAMAN-BM_WBKLK0048_sales_DEKSEL_NEO_NANO__DEKSEL_NANO_BRANCH_SUPPLY_2026_09_21_20_13_24.xls",
+  "document_type": "Excel Spreadsheet",
+  "company_name": null,
+  "date": null,
+  "tables": [
+    {
+      "table_name": "Sheet1",
+      "columns": [
+        "Branch Transfer May'26",
+        "Unnamed: 1",
+        "Unnamed: 2",
+        "Unnamed: 3",
+        "Unnamed: 4",
+        "Unnamed: 5"
+      ],
+      "rows": [
+        [
+          "Item code",
+          "Item Name",
+          "Br. Name",
+          "Mfg Name",
+          "Transfer Qty",
+          "Transfer Value"
+        ],
+        [
+          "P31588",
+          "DEKSEL NANO SYP 5ML SUGAR FREE",
+          "FRANK ROSS PHARMACY(PRINCE ANWAR SHAH)",
+          "PULSE PHARMACEUTICALS PVT LTD",
+          "5",
+          "361.09"
+        ],
+        [
+          "P31588",
+          "DEKSEL NANO SYP 5ML SUGAR FREE",
+          "FRANK ROSS PHARMACY(HARISH MUKHERJEE)",
+          "PULSE PHARMACEUTICALS PVT LTD",
+          "10",
+          "650.86"
+        ],
+        [
+          "P31588",
+          "DEKSEL NANO SYP 5ML SUGAR FREE",
+          "FRANK ROSS PHARMACY(EKBALPORE)",
+          "PULSE PHARMACEUTICALS PVT LTD",
+          "6",
+          "411.91"
+        ],
+        [
+          "P31588",
+          "DEKSEL NANO SYP 5ML SUGAR FREE",
+          "FRANK ROSS PHARMACY(DUMDUM)",
+          "PULSE PHARMACEUTICALS PVT LTD",
+          "6",
+          "433.3"
+        ],
+        [
+          "P31588",
+          "DEKSEL NANO SYP 5ML SUGAR FREE",
+          "FRANK ROSS PHARMACY(KHARAGPUR IIT)",
+          "PULSE PHARMACEUTICALS PVT LTD",
+          "200",
+          "13730.3"
+        ],
+        [
+          "P31588",
+          "DEKSEL NANO SYP 5ML SUGAR FREE",
+          "FRANK ROSS PHARMACY(CIT ROAD)",
+          "PULSE PHARMACEUTICALS PVT LTD",
+          "3",
+          "216.65"
+        ],
+        [
+          "P31588",
+          "DEKSEL NANO SYP 5ML SUGAR FREE",
+          "FRANK ROSS PHARMACY(BEHALA SHAKUNTALA PA",
+          "PULSE PHARMACEUTICALS PVT LTD",
+          "11",
+          "758.73"
+        ],
+        [
+          "P31588",
+          "DEKSEL NANO SYP 5ML SUGAR FREE",
+          "FRANK ROSS PHARMACY(KARAYA ROAD)",
+          "PULSE PHARMACEUTICALS PVT LTD",
+          "1",
+          "72.22"
+        ],
+        [
+          "P31588",
+          "DEKSEL NANO SYP 5ML SUGAR FREE",
+          "FRANK ROSS PHARMACY(KALYANI)",
+          "PULSE PHARMACEUTICALS PVT LTD",
+          "3",
+          "216.65"
+        ],
+        [
+          "P31588",
+          "DEKSEL NANO SYP 5ML SUGAR FREE",
+          "FRANK ROSS PHARMACY(SANTOSHPUR)",
+          "PULSE PHARMACEUTICALS PVT LTD",
+          "1",
+          "72.22"
+        ],
+        [
+          "P31588",
+          "DEKSEL NANO SYP 5ML SUGAR FREE",
+          "FRANK ROSS PHARMACY(BALLYGUNGE STATION)",
+          "PULSE PHARMACEUTICALS PVT LTD",
+          "1",
+          "72.22"
+        ],
+        [
+          "P31588",
+          "DEKSEL NANO SYP 5ML SUGAR FREE",
+          "FRANK ROSS PHARMACY(TAMLUK)",
+          "PULSE PHARMACEUTICALS PVT LTD",
+          "5",
+          "339.69"
+        ],
+        [
+          "P31588",
+          "DEKSEL NANO SYP 5ML SUGAR FREE",
+          "FRANK ROSS PHARMACY(MIDNAPORE ALIGUNJ)",
+          "PULSE PHARMACEUTICALS PVT LTD",
+          "2",
+          "144.43"
+        ],
+        [
+          "P31588",
+          "DEKSEL NANO SYP 5ML SUGAR FREE",
+          "FRANK ROSS PHARMACY(DANESH SEIKH LANE)",
+          "PULSE PHARMACEUTICALS PVT LTD",
+          "3",
+          "216.65"
+        ],
+        [
+          "P31588",
+          "DEKSEL NANO SYP 5ML SUGAR FREE",
+          "FRANK ROSS PHARMACY(NAIHATI GARUR FARI)",
+          "PULSE PHARMACEUTICALS PVT LTD",
+          "1",
+          "65.09"
+        ],
+        [
+          "P31588",
+          "DEKSEL NANO SYP 5ML SUGAR FREE",
+          "FRANK ROSS PHARMACY(MINTO PARK)",
+          "PULSE PHARMACEUTICALS PVT LTD",
+          "1",
+          "72.22"
+        ],
+        [
+          "P31588",
+          "DEKSEL NANO SYP 5ML SUGAR FREE",
+          "FRANK ROSS PHARMACY(KANCHRAPARA)",
+          "PULSE PHARMACEUTICALS PVT LTD",
+          "7",
+          "505.52"
+        ],
+        [
+          "P31588",
+          "DEKSEL NANO SYP 5ML SUGAR FREE",
+          "FRANK ROSS PHARMACY(RAJPUR)",
+          "PULSE PHARMACEUTICALS PVT LTD",
+          "4",
+          "260.34"
+        ],
+        [
+          "P31588",
+          "DEKSEL NANO SYP 5ML SUGAR FREE",
+          "FRANK ROSS PHARMACY(KANKINARA)",
+          "PULSE PHARMACEUTICALS PVT LTD",
+          "1",
+          "65.09"
+        ],
+        [
+          "P31588",
+          "DEKSEL NANO SYP 5ML SUGAR FREE",
+          "FRANK ROSS PHARMACY(ULUBERIA)",
+          "PULSE PHARMACEUTICALS PVT LTD",
+          "1",
+          "72.22"
+        ],
+        [
+          "P31588",
+          "DEKSEL NANO SYP 5ML SUGAR FREE",
+          "FRANK ROSS PHARMACY(MADHYAMGRAM)",
+          "PULSE PHARMACEUTICALS PVT LTD",
+          "8",
+          "520.69"
+        ],
+        [
+          "P31588",
+          "DEKSEL NANO SYP 5ML SUGAR FREE",
+          "FRANK ROSS PHARMACY(MADANPUR)",
+          "PULSE PHARMACEUTICALS PVT LTD",
+          "3",
+          "216.65"
+        ],
+        [
+          "P31588",
+          "DEKSEL NANO SYP 5ML SUGAR FREE",
+          "FRANK ROSS PHARMACY(HARINGHATA)",
+          "PULSE PHARMACEUTICALS PVT LTD",
+          "1",
+          "72.22"
+        ],
+        [
+          "P31588",
+          "DEKSEL NANO SYP 5ML SUGAR FREE",
+          "FRANK ROSS PHARMACY(BURDWAN CURZON GATE)",
+          "PULSE PHARMACEUTICALS PVT LTD",
+          "1",
+          "72.22"
+        ],
+        [
+          "P31588",
+          "DEKSEL NANO SYP 5ML SUGAR FREE",
+          "FRANK ROSS PHARMACY(SINGUR)",
+          "PULSE PHARMACEUTICALS PVT LTD",
+          "7",
+          "505.52"
+        ],
+        [
+          "P31588",
+          "DEKSEL NANO SYP 5ML SUGAR FREE",
+          "FRANK ROSS PHARMACY -KUSTIA (CGHS)",
+          "PULSE PHARMACEUTICALS PVT LTD",
+          "4",
+          "288.87"
+        ],
+        [
+          "P31588",
+          "DEKSEL NANO SYP 5ML SUGAR FREE",
+          "FRANK ROSS PHARMACY (ARAMBAGH)",
+          "PULSE PHARMACEUTICALS PVT LTD",
+          "4",
+          "274.6"
+        ],
+        [
+          "P31588",
+          "DEKSEL NANO SYP 5ML SUGAR FREE",
+          "FRANK ROSS PHARMACY (PADDAPUKUR SARAT BO",
+          "PULSE PHARMACEUTICALS PVT LTD",
+          "4",
+          "288.87"
+        ],
+        [
+          "P31588",
+          "DEKSEL NANO SYP 5ML SUGAR FREE",
+          "FRANK ROSS PHARMACY(CONTAI SUPER MARKET)",
+          "PULSE PHARMACEUTICALS PVT LTD",
+          "2",
+          "144.43"
+        ],
+        [
+          "P31588",
+          "DEKSEL NANO SYP 5ML SUGAR FREE",
+          "FRANK ROSS PHARMA-PARADIP (IOCL)",
+          "PULSE PHARMACEUTICALS PVT LTD",
+          "76",
+          "5488.5"
+        ],
+        [
+          "P31588",
+          "DEKSEL NANO SYP 5ML SUGAR FREE",
+          "FRANK ROSS PHARMA (OMC BHUBANESWAR)",
+          "PULSE PHARMACEUTICALS PVT LTD",
+          "30",
+          "2166.51"
+        ],
+        [
+          "P31588",
+          "DEKSEL NANO SYP 5ML SUGAR FREE",
+          "FRANK ROSS PHARMA (OMC KALIAPANI)",
+          "PULSE PHARMACEUTICALS PVT LTD",
+          "50",
+          "3610.85"
+        ],
+        [
+          "P31588",
+          "DEKSEL NANO SYP 5ML SUGAR FREE",
+          "FRANK ROSS PHARMA (OMC GANDHAMARDAN)",
+          "PULSE PHARMACEUTICALS PVT LTD",
+          "7",
+          "491.26"
+        ],
+        [
+          "P31588",
+          "DEKSEL NANO SYP 5ML SUGAR FREE",
+          "EMAMI FRANK ROSS LTD (SILIGURI WAREHOUSE",
+          "PULSE PHARMACEUTICALS PVT LTD",
+          "22",
+          "1588.77"
+        ],
+        [
+          "P31588",
+          "DEKSEL NANO SYP 5ML SUGAR FREE",
+          "FRANK ROSS PHARMACY (KASBA RAJDANGA)",
+          "PULSE PHARMACEUTICALS PVT LTD",
+          "10",
+          "679.39"
+        ],
+        [
+          "P31588",
+          "DEKSEL NANO SYP 5ML SUGAR FREE",
+          "FRANK ROSS PHARMACY (TAMLUK JAIL MORE)",
+          "PULSE PHARMACEUTICALS PVT LTD",
+          "3",
+          "216.65"
+        ],
+        [
+          "P31588",
+          "DEKSEL NANO SYP 5ML SUGAR FREE",
+          "FRANK ROSS PHARMACY (NAGARUKHRA)",
+          "PULSE PHARMACEUTICALS PVT LTD",
+          "4",
+          "288.87"
+        ],
+        [
+          "P31588",
+          "DEKSEL NANO SYP 5ML SUGAR FREE",
+          "FRANK ROSS PHARMACY (BEHALA-RAJA RAM MOH",
+          "PULSE PHARMACEUTICALS PVT LTD",
+          "4",
+          "288.87"
+        ],
+        [
+          "P31587",
+          "DEKSEL NEO NANO SYP 5ML",
+          "FRANK ROSS PHARMACY(SOUTH CITY)",
+          "PULSE PHARMACEUTICALS PVT LTD",
+          "2",
+          "144.42"
+        ],
+        [
+          "P31587",
+          "DEKSEL NEO NANO SYP 5ML",
+          "FRANK ROSS PHARMACY(EKBALPORE)",
+          "PULSE PHARMACEUTICALS PVT LTD",
+          "1",
+          "65.09"
+        ],
+        [
+          "P31587",
+          "DEKSEL NEO NANO SYP 5ML",
+          "FRANK ROSS PHARMACY(PHOOL BAGAN)",
+          "PULSE PHARMACEUTICALS PVT LTD",
+          "1",
+          "72.21"
+        ],
+        [
+          "P31587",
+          "DEKSEL NEO NANO SYP 5ML",
+          "FRANK ROSS PHARMACY(MULLICK BAZAR)",
+          "PULSE PHARMACEUTICALS PVT LTD",
+          "3",
+          "216.62"
+        ],
+        [
+          "P31587",
+          "DEKSEL NEO NANO SYP 5ML",
+          "FRANK ROSS PHARMACY(KHARAGPUR IIT)",
+          "PULSE PHARMACEUTICALS PVT LTD",
+          "257",
+          "17667.21"
+        ],
+        [
+          "P31587",
+          "DEKSEL NEO NANO SYP 5ML",
+          "FRANK ROSS PHARMACY(GURUSADAY)",
+          "PULSE PHARMACEUTICALS PVT LTD",
+          "3",
+          "216.62"
+        ],
+        [
+          "P31587",
+          "DEKSEL NEO NANO SYP 5ML",
+          "FRANK ROSS PHARMACY(THAKURPUKUR)",
+          "PULSE PHARMACEUTICALS PVT LTD",
+          "2",
+          "130.18"
+        ],
+        [
+          "P31587",
+          "DEKSEL NEO NANO SYP 5ML",
+          "FRANK ROSS PHARMACY(KALIKAPUR)",
+          "PULSE PHARMACEUTICALS PVT LTD",
+          "1",
+          "72.21"
+        ],
+        [
+          "P31587",
+          "DEKSEL NEO NANO SYP 5ML",
+          "FRANK ROSS PHARMACY(TAMLUK)",
+          "PULSE PHARMACEUTICALS PVT LTD",
+          "2",
+          "137.3"
+        ],
+        [
+          "P31587",
+          "DEKSEL NEO NANO SYP 5ML",
+          "FRANK ROSS PHARMACY (JIAGANJ MARKET)",
+          "PULSE PHARMACEUTICALS PVT LTD",
+          "1",
+          "72.21"
+        ],
+        [
+          "P31587",
+          "DEKSEL NEO NANO SYP 5ML",
+          "FRANK ROSS PHARMACY(KATWA)",
+          "PULSE PHARMACEUTICALS PVT LTD",
+          "2",
+          "144.42"
+        ],
+        [
+          "P31587",
+          "DEKSEL NEO NANO SYP 5ML",
+          "FRANK ROSS PHARMA-PARADIP (IOCL)",
+          "PULSE PHARMACEUTICALS PVT LTD",
+          "2",
+          "144.42"
+        ],
+        [
+          "P31587",
+          "DEKSEL NEO NANO SYP 5ML",
+          "FRANK ROSS PHARMA (OMC BHUBANESWAR)",
+          "PULSE PHARMACEUTICALS PVT LTD",
+          "10",
+          "722.08"
+        ]
+      ],
+      "row_count": 52,
+      "col_count": 6,
+      "has_merged_cells": false
+    }
+  ],
+  "plain_text": "Excel file with 1 sheet(s):\n\nSheet: Sheet1\nRows: 52, Columns: 6\nColumn names: Branch Transfer May'26, Unnamed: 1, Unnamed: 2, Unnamed: 3, Unnamed: 4, Unnamed: 5\n",
+  "metadata": {
+    "file_name": "NUC-BARDHAMAN-BM_WBKLK0048_sales_DEKSEL_NEO_NANO__DEKSEL_NANO_BRANCH_SUPPLY_2026_09_21_20_13_24.xls",
+    "file_path": "D:\\TEST\\backend\\input\\NUC-BARDHAMAN-BM_WBKLK0048_sales_DEKSEL_NEO_NANO__DEKSEL_NANO_BRANCH_SUPPLY_2026_09_21_20_13_24.xls",
+    "file_size": 28160,
+    "file_extension": ".xls",
+    "processed_at": "2026-09-30 15:34:21.533175",
+    "extraction_time_ms": 27
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "file_name": "GLA-CUTTACK-BM_ORCTK06_sales_S S AUG26 STMNT  (1)_2026_09_03_00_03_51.pdf",
+  "document_type": "Stock & Sales Statement",
+  "company_name": "S.S. ASSOCIATES",
+  "date": "01/08/2026 - 31/08/2026",
+  "tables": [
+    {
+      "table_name": "PULSE GLADIUS STOCK & SALES STATEMENT",
+      "columns": [
+        "PRODUCT DESCRIPTION",
+        "OPENING STOCK",
+        "RECEIVE QUANTITY",
+        "ISSUE QUANTITY",
+        "CLOSING STOCK"
+      ],
+      "rows": [
+        [
+          "ALPHANEURON TAB 10 S",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "ARIXIB 90 10 S",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "ARIXIB MR 10 S",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "BAKWEL 4 10 S",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "BAKWEL A TAB 10 S",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "BAKWEL AP TAB 10 S",
+          "13",
+          "0",
+          "1",
+          "12"
+        ],
+        [
+          "DENCIUM ND3 10 S",
+          "5",
+          "12",
+          "5",
+          "12"
+        ],
+        [
+          "PRENURA 75 14 S",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "PRENURA M 10 S",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "PRENURA MNT CAP 10 S",
+          "13",
+          "10",
+          "12",
+          "11"
+        ],
+        [
+          "PROAXEN 10 S",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "VOLTANEURON DN TAB 10 S",
+          "1",
+          "0",
+          "0",
+          "1"
+        ],
+        [
+          "TOTAL",
+          "32",
+          "22",
+          "18",
+          "36"
+        ]
+      ],
+      "row_count": 13,
+      "col_count": 5,
+      "has_merged_cells": false
+    }
+  ],
+  "plain_text": "S.S. ASSOCIATES\nKALIGALI, CUTTACK-753002, ODISHA.\n: 3594104,7682905865,7682905866,9040060400 E-Mail : s_associates05@yah\nD.L.NO. : CU-17335W/CU-17336WC/CU-6008WX\nPULSE GLADIUS STOCK & SALES STATEMENT 01/08/2026 - 31/08/2026\nMARG ERP NANO & - Cheque R- H750 | Solution - GST Enabled | Online Banking | Loan | Call 9477",
+  "metadata": {
+    "file_name": "GLA-CUTTACK-BM_ORCTK06_sales_S S AUG26 STMNT  (1)_2026_09_03_00_03_51.pdf",
+    "file_path": "D:\\TEST\\backend\\input\\GLA-CUTTACK-BM_ORCTK06_sales_S S AUG26 STMNT  (1)_2026_09_03_00_03_51.pdf",
+    "file_size": 92333,
+    "file_extension": ".pdf",
+    "processed_at": "2026-09-18 12:46:21.821170",
+    "extraction_time_ms": 41249
+  }
+}

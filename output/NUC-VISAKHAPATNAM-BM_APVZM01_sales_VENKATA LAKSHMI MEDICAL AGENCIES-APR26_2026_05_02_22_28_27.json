@@ -1,0 +1,151 @@
+{
+  "file_name": "NUC-VISAKHAPATNAM-BM_APVZM01_sales_VENKATA LAKSHMI MEDICAL AGENCIES-APR26_2026_05_02_22_28_27.pdf",
+  "document_type": "STOCK AND SALES STATEMENT",
+  "company_name": "VENKATALAKSHMI MEDICAL AGENCIES",
+  "date": "01/Apr/2026 TO 30/Apr/2026",
+  "tables": [
+    {
+      "table_name": "Summary of Stock and Sales",
+      "columns": [
+        "Category",
+        "Value"
+      ],
+      "rows": [
+        [
+          "Opening Value",
+          "31,612.09"
+        ],
+        [
+          "Purchase",
+          "8,647.12"
+        ],
+        [
+          "Sales",
+          "19,636.07"
+        ],
+        [
+          "Sales Return",
+          "0.00"
+        ],
+        [
+          "Purchase Return",
+          "0.00"
+        ],
+        [
+          "Closing Value",
+          "19,947.86"
+        ]
+      ],
+      "row_count": 6,
+      "col_count": 2,
+      "has_merged_cells": false
+    },
+    {
+      "table_name": "Item-wise Stock Details",
+      "columns": [
+        "Item Name",
+        "Pack",
+        "Opening",
+        "Received",
+        "Issued",
+        "PReturn",
+        "SReturn",
+        "Closing"
+      ],
+      "rows": [
+        [
+          "PULSE MAXIMUS",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Deksel kid nano dr",
+          "15ml",
+          "0.00",
+          "54.00",
+          "48.00",
+          "0.00",
+          "0.00",
+          "6.00"
+        ],
+        [
+          "Deksel neo",
+          "5ml",
+          "330.00",
+          "0.00",
+          "165.00",
+          "0.00",
+          "0.00",
+          "165.00"
+        ],
+        [
+          "DEKSEL SPRAY",
+          "1'S.",
+          "6.00",
+          "0.00",
+          "0.00",
+          "0.00",
+          "0.00",
+          "6.00"
+        ],
+        [
+          "PULSE MAXIMUS",
+          "0",
+          "0.00",
+          "0.00",
+          "0.00",
+          "0.00",
+          "0.00",
+          "0.00"
+        ],
+        [
+          "XTRACAL P SY",
+          "200M",
+          "9.00",
+          "7.00",
+          "12.00",
+          "0.00",
+          "0.00",
+          "4.00"
+        ],
+        [
+          "XTRACAL PM",
+          "10S",
+          "43.00",
+          "0.00",
+          "4.00",
+          "0.00",
+          "0.00",
+          "39.00"
+        ],
+        [
+          "GroupTotal :",
+          "",
+          "31,612.09",
+          "8,647.12",
+          "19,636.07",
+          "0.00",
+          "0.00",
+          "19,947.86"
+        ]
+      ],
+      "row_count": 8,
+      "col_count": 8,
+      "has_merged_cells": false
+    }
+  ],
+  "plain_text": "VENKATALAKSHMI MEDICAL AGENCIES\nD.N:6-7-29,1ST.FLOOR CHINNA VEEDHI,VIZIANAGARAM. , VIZIANAGARAM\nSTOCK AND SALES STATEMENT FROM 01/Apr/2026 TO 30/Apr/2026",
+  "metadata": {
+    "file_name": "NUC-VISAKHAPATNAM-BM_APVZM01_sales_VENKATA LAKSHMI MEDICAL AGENCIES-APR26_2026_05_02_22_28_27.pdf",
+    "file_path": "D:\\TEST\\backend\\input\\NUC-VISAKHAPATNAM-BM_APVZM01_sales_VENKATA LAKSHMI MEDICAL AGENCIES-APR26_2026_05_02_22_28_27.pdf",
+    "file_size": 18265,
+    "file_extension": ".pdf",
+    "processed_at": "2026-09-11 10:10:02.056499",
+    "extraction_time_ms": 26273
+  }
+}

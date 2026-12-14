@@ -1,0 +1,89 @@
+{
+  "file_name": "ZEN-VIJAYAWADA-BM_ZAPNLR0009_sales_Nellore Srivari SSS Feb 26_2026_03_23_13_50_54.pdf",
+  "document_type": "STOCK & SALES ANALYSIS",
+  "company_name": "SRIVARI DISTRIBUTORS",
+  "date": "01/02/2026 - 28/02/2026",
+  "tables": [
+    {
+      "table_name": "PULSE NUTRISCIENCE-STOCKIST",
+      "columns": [
+        "ITEM DESCRIPTION",
+        "",
+        "OPENING",
+        "RECEIPT",
+        "ISSUE",
+        "CLOSING"
+      ],
+      "rows": [
+        [
+          "COPEWEL-CC VANILLA 400GM",
+          "PCS",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "COPEWEL-HP VANILLA 400GM",
+          "PCS",
+          "5",
+          "0",
+          "0",
+          "5"
+        ],
+        [
+          "COPEWEL-HPC VANILLA 400GM",
+          "PCS",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "COPEWEL-RC VANILLA 400GM",
+          "PCS",
+          "13",
+          "0",
+          "6",
+          "7"
+        ],
+        [
+          "GRADUAL VANILLA 400GM",
+          "PCS",
+          "1",
+          "0",
+          "0",
+          "1"
+        ],
+        [
+          "PROTEINUS SACHET 10X6GM",
+          "PCS",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "TOTAL",
+          "",
+          "12749",
+          "0",
+          "3661",
+          "9088"
+        ]
+      ],
+      "row_count": 7,
+      "col_count": 6,
+      "has_merged_cells": false
+    }
+  ],
+  "plain_text": "D.NO:14/183,GROUND FLOOR,DEVI REDDY VARI ST, TRUNK ROAD,NELLORE-524001 (A.P) PH:0861-230 6942\nGSTIN : 37BOAPK6427A1ZB_\nPhone : PE 98667 21357-K.DIWAKAR E-Mail : srivarinellore@gmail.com\nGSTIN : 37BOAPK6427A1ZB",
+  "metadata": {
+    "file_name": "ZEN-VIJAYAWADA-BM_ZAPNLR0009_sales_Nellore Srivari SSS Feb 26_2026_03_23_13_50_54.pdf",
+    "file_path": "D:\\TEST\\backend\\input\\ZEN-VIJAYAWADA-BM_ZAPNLR0009_sales_Nellore Srivari SSS Feb 26_2026_03_23_13_50_54.pdf",
+    "file_size": 8081,
+    "file_extension": ".pdf",
+    "processed_at": "2026-09-04 09:25:14.445354",
+    "extraction_time_ms": 41244
+  }
+}

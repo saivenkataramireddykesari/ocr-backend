@@ -1,0 +1,127 @@
+{
+  "file_name": "STI-VIJAYAWADA-BM_APONG03_sales_Bhavani Aug Guntur_2026_09_16_11_05_52.pdf",
+  "document_type": "STOCK AND SALES STATEMENT",
+  "company_name": "BHAVANI MEDICAL AGENCIES",
+  "date": "01/Aug/2026 TO 31/Aug/2026",
+  "tables": [
+    {
+      "table_name": "Summary Statement",
+      "columns": [
+        "Description",
+        "Value"
+      ],
+      "rows": [
+        [
+          "Opening Value",
+          "2,038.40"
+        ],
+        [
+          "Purchase",
+          "2,038.47"
+        ],
+        [
+          "Sales",
+          "1,087.23"
+        ],
+        [
+          "Sales Return",
+          "0.00"
+        ],
+        [
+          "Purchase Return",
+          "156.94"
+        ],
+        [
+          "Closing Value",
+          "3,057.60"
+        ]
+      ],
+      "row_count": 6,
+      "col_count": 2,
+      "has_merged_cells": false
+    },
+    {
+      "table_name": "Item-wise Stock Details",
+      "columns": [
+        "Item Name",
+        "Pack",
+        "Opening",
+        "Received",
+        "Issued",
+        "Issfree",
+        "PReturn",
+        "SReturn",
+        "Closing"
+      ],
+      "rows": [
+        [
+          "PULSE-STIMULUS",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "HISTAVERT 24 10'S",
+          "10'S",
+          "21.00",
+          "20.00",
+          "10.00",
+          "0.00",
+          "1.00",
+          "0.00",
+          "30.00"
+        ],
+        [
+          "HISTAVERT 8 MG",
+          "15,S",
+          "0.00",
+          "0.00",
+          "0.00",
+          "0.00",
+          "1.00",
+          "1.00",
+          "0.00"
+        ],
+        [
+          "PULSE-STIMULUS",
+          "0",
+          "0.00",
+          "0.00",
+          "0.00",
+          "0.00",
+          "0.00",
+          "0.00",
+          "0.00"
+        ],
+        [
+          "GroupTotal :",
+          "",
+          "2,038.40",
+          "2,038.47",
+          "1,087.23",
+          "2.00",
+          "",
+          "0.00",
+          "3,057.60"
+        ]
+      ],
+      "row_count": 5,
+      "col_count": 9,
+      "has_merged_cells": false
+    }
+  ],
+  "plain_text": "BHAVANI MEDICAL AGENCIES #4-377,VENKATESWARA NAGAR,KURNOOL ROAD , ONGOLE STOCK AND SALES STATEMENT FROM 01/Aug/2026 TO 31/Aug/2026 Opening Value 2,038.40 Purchase 2,038.47 Sales 1,087.23 Sales Return 0.00 Purchase Return 156.94 Closing Value 3,057.60 Item Name Pack Opening Received Issued Issfree PReturn SReturn Closing PULSE-STIMULUS HISTAVERT 24 10'S 10'S 21.00 20.00 10.00 0.00 1.00 0.00 30.00 HISTAVERT 8 MG 15,S 0.00 0.00 0.00 0.00 1.00 1.00 0.00 PULSE-STIMULUS 0 0.00 0.00 0.00 0.00 0.00 0.00 0.00 GroupTotal : 2,038.40 2,038.47 1,087.23 2.00 0.00 3,057.60",
+  "metadata": {
+    "file_name": "STI-VIJAYAWADA-BM_APONG03_sales_Bhavani Aug Guntur_2026_09_16_11_05_52.pdf",
+    "file_path": "D:\\TEST\\backend\\input\\STI-VIJAYAWADA-BM_APONG03_sales_Bhavani Aug Guntur_2026_09_16_11_05_52.pdf",
+    "file_size": 15377,
+    "file_extension": ".pdf",
+    "processed_at": "2026-09-18 09:48:54.408025",
+    "extraction_time_ms": 42392
+  }
+}

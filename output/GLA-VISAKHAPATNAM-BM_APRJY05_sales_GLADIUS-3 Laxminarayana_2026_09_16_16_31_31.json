@@ -1,0 +1,70 @@
+{
+  "file_name": "GLA-VISAKHAPATNAM-BM_APRJY05_sales_GLADIUS-3 Laxminarayana_2026_09_16_16_31_31.pdf",
+  "document_type": "STOCK & SALES ANALYSIS",
+  "company_name": "SRI LAKSHMI NARAYANA MEDICAL AGENCIES",
+  "date": "01/08/2026 - 31/08/2026",
+  "tables": [
+    {
+      "table_name": "STOCK & SALES ANALYSIS (PULSE PHARMA ( GLADIUS))",
+      "columns": [
+        "Item Name",
+        "Pack Size",
+        "Unit",
+        "OPENING",
+        "RECEIPT",
+        "ISSUE",
+        "CLOSING"
+      ],
+      "rows": [
+        [
+          "PRENURA MNT TAB",
+          "10S",
+          "PCS",
+          "10",
+          "-",
+          "-",
+          "10"
+        ],
+        [
+          "PRENURA NT",
+          "10'S",
+          "TAB",
+          "10",
+          "-",
+          "-",
+          "10"
+        ],
+        [
+          "PROAXEN",
+          "10'S",
+          "TAB",
+          "19",
+          "81",
+          "25",
+          "75"
+        ],
+        [
+          "TOTAL",
+          "",
+          "",
+          "5296",
+          "9835",
+          "3036",
+          "12096"
+        ]
+      ],
+      "row_count": 4,
+      "col_count": 7,
+      "has_merged_cells": false
+    }
+  ],
+  "plain_text": "SRI LAKSHMI NARAYANA MEDICAL AGENCIES\nD.NO:10-8-7 RANGREEJPET, RAJAMAHENDRAVARAM-533101.E.G(DIST)\nPhone : 9494842225 E-Mail : sln9795c@gmail.com\nGSTIN : 37AEQFS9795C1Z5 F.LIC.NO : 10121004000712",
+  "metadata": {
+    "file_name": "GLA-VISAKHAPATNAM-BM_APRJY05_sales_GLADIUS-3 Laxminarayana_2026_09_16_16_31_31.pdf",
+    "file_path": "D:\\TEST\\backend\\input\\GLA-VISAKHAPATNAM-BM_APRJY05_sales_GLADIUS-3 Laxminarayana_2026_09_16_16_31_31.pdf",
+    "file_size": 2955,
+    "file_extension": ".pdf",
+    "processed_at": "2026-09-18 10:12:59.469548",
+    "extraction_time_ms": 30994
+  }
+}

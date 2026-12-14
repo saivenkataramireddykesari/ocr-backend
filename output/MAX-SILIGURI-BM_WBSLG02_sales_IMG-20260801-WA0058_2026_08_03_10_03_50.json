@@ -1,0 +1,97 @@
+{
+  "file_name": "MAX-SILIGURI-BM_WBSLG02_sales_IMG-20260801-WA0058_2026_08_03_10_03_50.jpg",
+  "document_type": "Sales & Stock Statement",
+  "company_name": "M/S RUCHI MEDICO",
+  "date": "Aug 1,2026",
+  "tables": [
+    {
+      "table_name": "Product Stock Details",
+      "columns": [
+        "PRODUCT NAME",
+        "PACKING",
+        "Op.Bal. Qty.",
+        "Receipt Qty.",
+        "Total Qty.",
+        "Issue Qty.",
+        "Closing Balance"
+      ],
+      "rows": [
+        [
+          "ARTHOCERIN A TAB",
+          "10'S",
+          "30",
+          "0",
+          "30",
+          "0",
+          "30"
+        ],
+        [
+          "ARTHOCERIN G TAB",
+          "10'S",
+          "100",
+          "0",
+          "100",
+          "0",
+          "100"
+        ],
+        [
+          "BAKBONE TAB",
+          "15 'S",
+          "8",
+          "0",
+          "8",
+          "0",
+          "8"
+        ],
+        [
+          "DEKSEL 60000 SYP",
+          "5 x5ML",
+          "392",
+          "180",
+          "572",
+          "242",
+          "330"
+        ],
+        [
+          "NEXPAR LA",
+          "15 'S",
+          "14",
+          "2",
+          "16",
+          "0",
+          "16"
+        ],
+        [
+          "SAFEGUARD SR TAB(NEW",
+          "15'S",
+          "6",
+          "0",
+          "6",
+          "0",
+          "6"
+        ],
+        [
+          "TOTAL",
+          "",
+          "169885",
+          "64420",
+          "234305",
+          "82923",
+          "146754"
+        ]
+      ],
+      "row_count": 7,
+      "col_count": 7,
+      "has_merged_cells": false
+    }
+  ],
+  "plain_text": "30/26,SISIR BHADURI SARANI,KHUDIRAMPALLY\nPage No.1\n(From 01/07/2026 Upto 31/07/2026)\nPULSE PHARMACEUTICAL PVT.LTD.\n*****\nRUCHI MEDICO\nSILIGURI",
+  "metadata": {
+    "file_name": "MAX-SILIGURI-BM_WBSLG02_sales_IMG-20260801-WA0058_2026_08_03_10_03_50.jpg",
+    "file_path": "D:\\TEST\\backend\\input\\MAX-SILIGURI-BM_WBSLG02_sales_IMG-20260801-WA0058_2026_08_03_10_03_50.jpg",
+    "file_size": 152781,
+    "file_extension": ".jpg",
+    "processed_at": "2026-10-08 14:52:26.059547",
+    "extraction_time_ms": 28373
+  }
+}

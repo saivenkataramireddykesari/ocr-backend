@@ -1,0 +1,94 @@
+{
+  "file_name": "STI-CUTTACK-BM_ORCTK05_sales_stock_reg (7)_2026_09_16_09_40_12.csv",
+  "document_type": "CSV Spreadsheet",
+  "company_name": null,
+  "date": null,
+  "tables": [
+    {
+      "table_name": "CSV Data",
+      "columns": [
+        "MAA KALI PHARMACEUTICAL AGENCIES"
+      ],
+      "rows": [
+        [
+          "STOCK REGISTER - SUMMARY"
+        ],
+        [
+          "   PERIOD : 01-08-2026 TO 31-08-2026                                                        "
+        ],
+        [
+          "   --------------------------------------------------------------------------------------------"
+        ],
+        [
+          "   ITEM NAME                UOM     O.B.     PUR.    S.RTN     SALE    P.RTN     C.B.     Expir"
+        ],
+        [
+          "                                    QNTY     QNTY     QNTY     QNTY     QNTY     QNTY      Date"
+        ],
+        [
+          "   --------------------------------------------------------------------------------------------"
+        ],
+        [
+          "   Mfg.: PULSE PHARMA(METABUS)DIV      "
+        ],
+        [
+          "   ------------------------------"
+        ],
+        [
+          "   BRIVALEX 50             15TAB      57         0.00              2               55     03-27"
+        ],
+        [
+          "   DEKSEL ND               5ML       195         0.00             60              135     05-26"
+        ],
+        [
+          "   EPINEXT 500             10TAB      45        50.00             41               54     02-26"
+        ],
+        [
+          "   HISTAVERT 16-TAB        15'T       30        30.00             28               32     04-27"
+        ],
+        [
+          "   HISTAVERT 24MG TAB      10'T       15         0.00              3               12     06-27"
+        ],
+        [
+          "   HISTAVERT OD 48MG       10TAB       8         0.00              0       8        0"
+        ],
+        [
+          "   MELSOMA                 12'ML       9        10.00              6               13     10-27"
+        ],
+        [
+          "   MELSOMA HD              10ml       11         0.00              3                8     10-27"
+        ],
+        [
+          "                                  -------------------------------------------------------------"
+        ],
+        [
+          "                                     370        90.00"
+        ],
+        [
+          "                                                          0      143       8      309"
+        ],
+        [
+          "                   O.B.      PUR.VAL.   SAL.RTN.     SALE     PUR.RTN.     C.B."
+        ],
+        [
+          "                    0.00     9833.80       0.00   15662.71   -1594.32    35136.33"
+        ],
+        [
+          "                                  -------------------------------------------------------------"
+        ]
+      ],
+      "row_count": 22,
+      "col_count": 1,
+      "has_merged_cells": false
+    }
+  ],
+  "plain_text": "CSV file with 22 rows and 1 columns.\n\nColumns: MAA KALI PHARMACEUTICAL AGENCIES\n\nFirst 10 rows:\nRow 1: STOCK REGISTER - SUMMARY\nRow 2:    PERIOD : 01-08-2026 TO 31-08-2026                                                        \nRow 3:    --------------------------------------------------------------------------------------------\nRow 4:    ITEM NAME                UOM     O.B.     PUR.    S.RTN     SALE    P.RTN     C.B.     Expir\nRow 5:                                     QNTY     QNTY     QNTY     QNTY     QNTY     QNTY      Date\nRow 6:    --------------------------------------------------------------------------------------------\nRow 7:    Mfg.: PULSE PHARMA(METABUS)DIV      \nRow 8:    ------------------------------\nRow 9:    BRIVALEX 50             15TAB      57         0.00              2               55     03-27\nRow 10:    DEKSEL ND               5ML       195         0.00             60              135     05-26\n... and 12 more rows\n",
+  "metadata": {
+    "file_name": "STI-CUTTACK-BM_ORCTK05_sales_stock_reg (7)_2026_09_16_09_40_12.csv",
+    "file_path": "D:\\TEST\\backend\\input\\STI-CUTTACK-BM_ORCTK05_sales_stock_reg (7)_2026_09_16_09_40_12.csv",
+    "file_size": 1886,
+    "file_extension": ".csv",
+    "processed_at": "2026-09-30 15:34:43.756260",
+    "extraction_time_ms": 10
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "file_name": "NUC-PUNE-BL_MHBLD02_sales_Rajat buldhana aug 2026_2026_09_07_18_11_51.pdf",
+  "document_type": "Stock & Sales Report",
+  "company_name": "RAJAT MEDICAL AGENCIES",
+  "date": "31/08/2026",
+  "tables": [
+    {
+      "table_name": "Product Sales Data",
+      "columns": [
+        "Product Name",
+        "Pack",
+        "LstSL",
+        "Open",
+        "Recd.",
+        "Sales",
+        "Close",
+        "Order",
+        "Pend",
+        "LstMove"
+      ],
+      "rows": [
+        [
+          "DEKSEL NEO",
+          "5ML",
+          "10",
+          "60",
+          "-",
+          "42",
+          "18",
+          "-18",
+          "-",
+          "20/08/26"
+        ],
+        [
+          "XTRACAL HD",
+          "15*S",
+          "-",
+          "60",
+          "-",
+          "-",
+          "60",
+          "-60",
+          "-",
+          "23/12/22"
+        ]
+      ],
+      "row_count": 2,
+      "col_count": 10,
+      "has_merged_cells": false
+    },
+    {
+      "table_name": "Financial Summary",
+      "columns": [
+        "Metric 1",
+        "Value 1",
+        "Metric 2",
+        "Value 2"
+      ],
+      "rows": [
+        [
+          "Last Month Sales",
+          "714.16",
+          "Open. Value",
+          "11,651.76"
+        ],
+        [
+          "Receipt Value",
+          "0.00",
+          "Sales Value",
+          "2,499.56"
+        ],
+        [
+          "Closing Value",
+          "8,652.29",
+          "[Order Value +0.00 -8652.29 ]",
+          ""
+        ]
+      ],
+      "row_count": 3,
+      "col_count": 4,
+      "has_merged_cells": false
+    }
+  ],
+  "plain_text": "RAJAT MEDICAL AGENCIES\nStock & Sales Report as on 31/08/2026 for : PULSE PHARMACEUTICALS (DIV.: MAXIMUS) Page : 1\n* - Near Expiry Product, # - Scheme On Product\n--- Page 2 ---\nThe image contains no discernible text.",
+  "metadata": {
+    "file_name": "NUC-PUNE-BL_MHBLD02_sales_Rajat buldhana aug 2026_2026_09_07_18_11_51.pdf",
+    "file_path": "D:\\TEST\\backend\\input\\NUC-PUNE-BL_MHBLD02_sales_Rajat buldhana aug 2026_2026_09_07_18_11_51.pdf",
+    "file_size": 2467,
+    "file_extension": ".pdf",
+    "processed_at": "2026-09-30 15:36:04.744684",
+    "extraction_time_ms": 30514
+  }
+}

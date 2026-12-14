@@ -1,0 +1,88 @@
+{
+  "file_name": "NUC-SILIGURI-BM_WBSLG02_sales_RUCHI AUG 26_2026_09_02_00_06_28.pdf",
+  "document_type": "Sales & Stock Statement",
+  "company_name": "M/S RUCHI MEDICO",
+  "date": "Aug 25,2026",
+  "tables": [
+    {
+      "table_name": "Sales & Stock Details",
+      "columns": [
+        "PRODUCT NAME",
+        "PACKING",
+        "Op.Bal. Qty.",
+        "Receipt Qty.",
+        "Total Qty.",
+        "Issue Qty.",
+        "Closing Balance"
+      ],
+      "rows": [
+        [
+          "DEKSEL NANO DROPS",
+          "15ML",
+          "53",
+          "0",
+          "53",
+          "48",
+          "5"
+        ],
+        [
+          "DEKSEL NEO SYP",
+          "5 x5ml",
+          "45",
+          "0",
+          "45",
+          "7",
+          "38"
+        ],
+        [
+          "NEXPAR SYP 100ML",
+          "100 ML",
+          "6",
+          "0",
+          "6",
+          "0",
+          "6"
+        ],
+        [
+          "XTRACAL HD 15'S",
+          "15 'S",
+          "1",
+          "0",
+          "1",
+          "0",
+          "1"
+        ],
+        [
+          "XTRACAL PM",
+          "10'S",
+          "106",
+          "0",
+          "106",
+          "4",
+          "102"
+        ],
+        [
+          "TOTAL",
+          "",
+          "39285",
+          "0",
+          "39285",
+          "10291",
+          "29506"
+        ]
+      ],
+      "row_count": 6,
+      "col_count": 7,
+      "has_merged_cells": false
+    }
+  ],
+  "plain_text": "M/S RUCHI MEDICO 30/26,SISIR BHADURI SARANI,KHUDIRAMPALLY Page No.1 Sales & Stock Statement(From 01/08/2026 Upto 25/08/2026) Aug 25,2026 PULSE PHARMACEUTICAL PVT.LTD. *****",
+  "metadata": {
+    "file_name": "NUC-SILIGURI-BM_WBSLG02_sales_RUCHI AUG 26_2026_09_02_00_06_28.pdf",
+    "file_path": "D:\\TEST\\backend\\input\\NUC-SILIGURI-BM_WBSLG02_sales_RUCHI AUG 26_2026_09_02_00_06_28.pdf",
+    "file_size": 310415,
+    "file_extension": ".pdf",
+    "processed_at": "2026-09-30 15:23:32.157066",
+    "extraction_time_ms": 28166
+  }
+}
